@@ -32,19 +32,26 @@
             rel="stylesheet"
         />
 
-        <link rel="stylesheet" href="css/style.css" />
+        <!-- css -->
+        <link rel="stylesheet" href="./css/style.css" />
+
         <script src="js/main.js" defer></script>
     </head>
     <body>
         <main>
-            <!-- ヘッダーエリア     -->
+            <!-- ヘッダーセクション     -->
             <header>
                 <h1 class="header__logo">Pilates Studio</h1>
                 <div class="header__nav"><span></span></div>
             </header>
-
+            <!-- ヒーローセクション -->
             <section id="hero" class="hero">
-                <div class="hero__img"></div>
+                <div class="hero__img">
+                    <img
+                        src="./image/hero-2107428118.webp"
+                        alt="生徒に寄り添う女性インストラクターの画像"
+                    />
+                </div>
                 <div class="hero__text">
                     <h2 class="hero__title">
                         まだ変われる。後ろ姿に、自信を。
@@ -55,35 +62,56 @@
                 </div>
                 <a class="btn btn__line" href="#">LINEで体験について相談する</a>
             </section>
+
+            <!-- キャッチフレーズセクション -->
             <section id="catch-band" class="catch-band">
-                <h2 class="catch-band__title">
+                <h2 class="section__title">
                     好きな服も、写真も。もっと楽しめる自分へ。美しい後ろ姿を目指して、今の身体と向き合う一歩を。
                 </h2>
             </section>
+
+            <!-- お悩みセクション -->
             <section id="foryou" class="foryou">
-                <h2 class="foryou__title">こんなお悩み、ありませんか？</h2>
+                <h2 class="section__title">こんなお悩み、ありませんか？</h2>
                 <ul class="foryou__cards">
                     <li>
-                        <img src="" alt="" />
+                        <img
+                            src="./image/concern-belly.webp"
+                            alt="下腹を気にする女性のイラスト"
+                        />
                         <p>痩せても、下腹が残る</p>
                     </li>
                     <li>
-                        <img src="" alt="" />
+                        <img
+                            src="./image/concern-posture.webp"
+                            alt="自分の姿を見て驚いている女性のイラスト"
+                        />
                         <p>背中が丸く、後ろ姿に年齢が出る</p>
                     </li>
                     <li>
-                        <img src="" alt="" />
+                        <img
+                            src="./image/concern-exercise.webp"
+                            alt="二の腕を気にしている女性のイラスト"
+                        />
                         <p>運動しても、効いている感じがしない</p>
                     </li>
                 </ul>
             </section>
             <section id="approach" class="approach">
+                <h2 class="section__title">
+                    そのお悩みに、姿勢から向き合います
+                </h2>
+                <h3 class="section__lead">
+                    体重の数字だけではわからない、身体の変化。その後ろ姿、年齢のせいと諦めていませんか？
+                </h3>
                 <article class="approach__card">
-                    <img src="" alt="" />
+                    <figure>
+                        <img src="" alt="1年で姿勢が改善した女性の画像" />
+                        <figcaption>
+                            初回体験時と1年後の比較写真です。姿勢が改善されています
+                        </figcaption>
+                    </figure>
 
-                    <figcaption>
-                        初回体験時と1年後の比較写真です。姿勢が改善されています
-                    </figcaption>
                     <div class="approach__duration">
                         <p class="approach__duration--title">レッスン歴</p>
                         <p class="approach__duration--year">1年</p>
@@ -91,31 +119,282 @@
 
                     <p class="approach__voice">変化についての感想・・・</p>
                 </article>
+                <button>他のビフォーアフターを見る</button>
             </section>
-            <section id="personal" class="personal"></section>
-            <section id="instructor" class="instructor"></section>
-            <section id="flow" class="flow"></section>
+            <section id="personal" class="personal">
+                <div class="personal__img">
+                    <img
+                        src="./image/personal-224012926.webp"
+                        alt="レッスン風景のイメージ画像"
+                    />
+                </div>
+                <div class="personal__text">
+                    <div class="section__title">
+                        わかってもらえる。<br />だから、続けられる。
+                    </div>
+                    <div class="section__lead">
+                        「身体のことをよくわかってくれる」「褒めて伸ばしてくれる」そんな関わり方を大切にしています。
+                    </div>
+                    <p class="personal__intro">
+                        個別レッスンなので、周りを気にせず自分のペースで進められます。
+                        運動が苦手でも、身体が固くても大丈夫。「できないこと」ではなく「できる形」をゆっくり増やしていきましょう。
+                        動きの理由もわかりやすくお伝えし、日常の中でも意識が変わるようお手伝いします。
+                    </p>
+
+                    <div class="personal__value">
+                        <h3 class="personal__value-title">
+                            レッスンで大切にすること
+                        </h3>
+                        <p class="personal__value-lead">
+                            身体と向き合う、5つの視点。
+                        </p>
+                        <dl class="personal__value-list">
+                            <dt>姿勢</dt>
+                            <dd>
+                                身体の深いところで働く筋肉を使い、内側から安定させる土台づくり
+                            </dd>
+                            <dt>肩・腰の負担感</dt>
+                            <dd>力の偏りを見直し、負担を分散させる動き</dd>
+                            <dt>引き締め</dt>
+                            <dd>
+                                使いにくい筋肉まで丁寧に使い、背中やお腹まわりのラインへ
+                            </dd>
+                            <dt>巡り</dt>
+                            <dd>
+                                全身を大きく動かして巡りを促し、日常のコンディショニングへ
+                            </dd>
+                            <dt>筋力</dt>
+                            <dd>
+                                自重とマシンの負荷で、しなやかでバランスのよい筋力を少しずつ
+                            </dd>
+                        </dl>
+                        <p class="note">
+                            変化の感じ方やペースには個人差があり、いずれも効果を保証するものではありません。
+                        </p>
+                        <p class="note">
+                            痛みや強い不調がある場合は、医療機関へのご相談をおすすめします。
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- インストラクターセクション -->
+            <section id="instructor" class="instructor">
+                <figure>
+                    <img
+                        src="./image/instructor_aya.webp"
+                        alt="インストラクターのアヤ"
+                    />
+                    <figcaption>インストラクター 彩</figcaption>
+                </figure>
+                <div class="instructor__text">
+                    <h2 class="section__title">
+                        身体を知ることが、自信につながるように。
+                    </h2>
+                    <p class="section__lead">
+                        悩みや身体の状態は、人によって異なります。決まったメニューをこなすのではなく、動きを丁寧に確認し、わかりやすくお伝えすることを大切にしています。今の身体と、これから目指したい姿に寄り添いながら、進めていきます。
+                    </p>
+                    <h3 class="instructor__qual">保有資格・修了コース</h3>
+                    <ul class="instructor__list">
+                        <li>
+                            FRP協会認定 マタニティピラティスインストラクター
+                        </li>
+                        <li>PACマット養成コース修了</li>
+                        <li>PACピラティスリフォーマー養成コース修了</li>
+                    </ul>
+                    <div class="insta">
+                        <p class="insta__lead">
+                            レッスンの様子やスタジオの日常をInstagramでご紹介しています。
+                        </p>
+                        <a href="#"
+                            ><img
+                                src="./image/Instagram_Glyph_Black.svg"
+                                alt="Instagramのロゴ"
+                        /></a>
+                        <ul>
+                            <li>
+                                <a href="#"
+                                    ><img
+                                        src="./image/insta_dummy.jpeg"
+                                        alt="投稿内容"
+                                /></a>
+                            </li>
+                            <li>
+                                <a href="#"
+                                    ><img
+                                        src="./image/insta_dummy.jpeg"
+                                        alt="投稿内容"
+                                /></a>
+                            </li>
+                            <li>
+                                <a href="#"
+                                    ><img
+                                        src="./image/insta_dummy.jpeg"
+                                        alt="投稿内容"
+                                /></a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="trial" class="trial">
+                <h2 class="trial__title">体験レッスン</h2>
+                <h3 class="trial__subtitle">
+                    体験レッスンはカウンセリングを含めて約60分。LINEでのご予約から当日の振り返りまで、流れをご紹介します。
+                </h3>
+                <div class="trial__flow">
+                    <ul>
+                        <li>
+                            <img
+                                src="./image/flow-step1-396937792.webp"
+                                alt="予約をする女性の画像"
+                            />
+                            <h3 class="trial__card-title">
+                                体験レッスンをご予約
+                            </h3>
+                            <p class="trial__lead">
+                                ご希望の日時をご指定ください。気になることがあれば予約時にお知らせください。
+                            </p>
+                        </li>
+                        <li>
+                            <h3 class="trial__card-title">
+                                来店・カウンセリング
+                            </h3>
+                            <p class="trial__lead">
+                                スタジオで気になることや目標・体調を伺い、レッスン内容を決めます。
+                            </p>
+                        </li>
+                        <li>
+                            <h3 class="trial__card-title">体験レッスン</h3>
+                            <p class="trial__lead">
+                                マットとリフォーマーを使って体験レッスンを行います。身体の状態を見ながらインストラクターがそばで丁寧にサポートします。
+                            </p>
+                        </li>
+                        <li>
+                            <h3 class="trial__card-title">振り返り・ご相談</h3>
+                            <p class="trial__lead">
+                                レッスンの感想を伺い、身体の変化の手がかりをお伝えします。今後のことなど、気になることがあればお聞かせください。
+                            </p>
+                        </li>
+                    </ul>
+                    <div class="trial__price">
+                        <h3 class="trial__price-title">体験レッスンの料金</h3>
+
+                        <p class="note">
+                            継続レッスンの料金や通い方は、LINEでお問い合わせください。
+                        </p>
+                        <p class="note">
+                            友だち追加だけでは予約確定になりませんので、質問だけでも大丈夫です。
+                        </p>
+                    </div>
+                </div>
+            </section>
             <section id="price" class="price"></section>
-            <section id="faq" class="faq"></section>
-            <section id="maternity" class="maternity"></section>
+
+            <!-- FAQセクション -->
+            <section id="faq" class="faq">
+                <dl>
+                    <div class="faq__qa">
+                        <dt class="faq__q">
+                            <button aria-expanded="false">
+                                ピラティスってなんですか？
+                            </button>
+                        </dt>
+                        <dd class="faq__a">
+                            呼吸を使いながら体幹や背骨まわりを動かし、姿勢と身体の使い方を整えていくエクササイズです。勢いで動くのではなく、身体のどこがどう動いているかを意識しながら、ひとつひとつの動きを丁寧にコントロールしていくのが特徴です。
+                        </dd>
+                    </div>
+
+                    <div class="faq__qa">
+                        <dt class="faq__q">
+                            <button aria-expanded="false">
+                                運動が苦手でも大丈夫ですか？
+                            </button>
+                        </dt>
+                        <dd class="faq__a">
+                            はい。運動経験や身体の状態に合わせて、動き方から丁寧にお伝えします。自分のペースで取り組める個別レッスンです。
+                        </dd>
+                    </div>
+
+                    <div class="faq__qa">
+                        <dt class="faq__q">
+                            <button aria-expanded="false">
+                                背中以外の悩みも相談できますか？
+                            </button>
+                        </dt>
+                        <dd class="faq__a">
+                            はい。下腹やヒップラインなど、気になることをお聞かせください。背中だけでなく、全身の姿勢と身体の使い方を確認します。
+                        </dd>
+                    </div>
+
+                    <div class="faq__qa">
+                        <dt class="faq__q">
+                            <button aria-expanded="false">
+                                何を持って行けばよいですか？
+                            </button>
+                        </dt>
+                        <dd class="faq__a">
+                            動きやすいウェアとタオルをご持参ください。ウェア・タオルのレンタルはございません。詳しくはご予約時にご案内いたします。
+                        </dd>
+                    </div>
+
+                    <div class="faq__qa">
+                        <dt class="faq__q">
+                            <button aria-expanded="false">
+                                広島市中区大手町にございます。
+                            </button>
+                        </dt>
+                        <dd class="faq__a">
+                            呼吸を使いながら体幹や背骨まわりを動かし、姿勢と身体の使い方を整えていくエクササイズです。勢いで動くのではなく、身体のどこがどう動いているかを意識しながら、ひとつひとつの動きを丁寧にコントロールしていくのが特徴です。
+                        </dd>
+                    </div>
+                </dl>
+            </section>
+
+            <!-- マタニティセクション -->
+            <section id="maternity" class="maternity">
+                <h2>妊娠中・産後の方へ</h2>
+                <ul>
+                    <li>
+                        <p class="maternity__message">
+                            マタニティ・産後の個別ピラティスは、専用ページで詳しくご案内しています。
+                            妊娠中はボディラインづくりとは目的を分け、体調や妊娠週数に合わせた運動を行います。
+                            産後は、体力の回復具合を確認しながら、少しずつ日常の動きにつなげていきます。
+                        </p>
+                        <p class="maternity__care">
+                            ※ 主治医の運動許可を確認いたします。
+                        </p>
+                        <a href="#" class="maternity__link"
+                            >マタニティピラティスのご案内</a
+                        >
+                    </li>
+                    <li></li>
+                </ul>
+            </section>
+
+            <!-- アクセスセクション -->
             <section id="access" class="access">
                 <h2>アクセス・店舗情報</h2>
                 <dl>
                     <dt>スタジオ名</dt>
-                    <dd>Pilates（ ピラティス）</dd>
+                    <dd>Pilates（ピラティス）</dd>
                     <dt>所在地</dt>
-                    <dd>
-                        広島市中区大手町（詳しい住所は、ご予約時にLINEでご案内します）
-                    </dd>
+                    <dd>広島市中区大手町</dd>
                     <dt>ご予約・ご相談</dt>
                     <dd>公式LINE（友だち追加後「体験希望」と送信）</dd>
                 </dl>
             </section>
-            <section id="footer" class="footer">
+
+            <!-- フッター -->
+            <footer>
                 <p>Materna Pilates</p>
                 <p>パーソナルピラティス</p>
                 <small>&copy;2026 Pilates. All rights reserved.</small>
-            </section>
+                <a href="#">プライバシーポリシー</a>
+            </footer>
+
+            <!-- navメニュー -->
             <section id="menu" class="menu">
                 <ul>
                     <li>お悩みと姿勢へのアプローチ</li>
