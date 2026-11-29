@@ -1,18 +1,18 @@
 // style.scss — 読み込み順を管理するだけのファイル
 // reset → common → セクション → メニュー
 // Dart Sass 用: sass scss/style.scss css/style.css --watch
-@use 'reset';
-@use 'common';
-@use 'sections/hero';
-@use 'sections/catch-band';
-@use 'sections/foryou';
-@use 'sections/approach';
-@use 'sections/personal';
-@use 'sections/instructor';
-@use 'sections/flow';
-@use 'sections/price';
-@use 'sections/faq';
-@use 'sections/maternity';
-@use 'sections/access';
-@use 'sections/footer';
-@use 'sections/menu';
+@use "reset";
+@use "common";
+@use "base";
+@use "sections/hero";
+@use "sections/catch-band";
+@use "sections/foryou";
+@use "sections/approach";
+@use "sections/personal";
+@use "sections/instructor";
+@use "sections/flow";
+@use "sections/faq";
+@use "sections/maternity";
+@use "sections/access";
+@use "sections/footer";
+@use "sections/menu";

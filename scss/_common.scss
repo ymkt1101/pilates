@@ -21,12 +21,18 @@ $lav-deep: #8468b3; // 濃いラベンダー
 $lav-soft: #e9e2f7; // 淡いラベンダー
 $line: #f0dce9; // 罫線
 
+// ---------- 専用色（変数化しないものも、ここに集約） ----------
 // 彩さんの写真の座布団だけ変数ではなく直書き（#bfaee4、12pxずらした面）。
 $aya-mat: #bfaee4;
-
-// ---------- 専用色（変数化しないものも、ここに集約） ----------
 // CTAグラデーション（ボタン専用。ラベルや背景には使わない）
-$cta-grad: linear-gradient(120deg, #eba9c6 0%, #d9a3c8 26%, #cda9d6 52%, #ac93d8 78%, #eba9c6 100%);
+$cta-grad: linear-gradient(
+    120deg,
+    #eba9c6 0%,
+    #d9a3c8 26%,
+    #cda9d6 52%,
+    #ac93d8 78%,
+    #eba9c6 100%
+);
 // LINEボタン（公式グリーン、変えない）
 $line-green: #06c755;
 $line-ink: #f7fff9;
@@ -34,9 +40,8 @@ $line-ink: #f7fff9;
 $maternity-ink: #b45f8b;
 
 // ---------- フォント ----------
-$font-heading: 'Shippori Mincho', serif; // 見出し（weight 600、行間 1.5）
-$font-body: 'Zen Kaku Gothic New', sans-serif; // 本文（16px、行間 1.9）
-$font-label: 'Cormorant Garamond', serif; // 英字ラベル（letter-spacing 0.22em、大文字）
+$font-heading: "Shippori Mincho", serif; // 見出し（weight 600、行間 1.5）
+$font-body: "Zen Kaku Gothic New", sans-serif; // 本文（16px、行間 1.9）
 
 // ---------- レイアウト・余白 ----------
 $wrap: 1080px; // 中央カラム .wrap（左右 padding 16px を含む）
@@ -60,42 +65,42 @@ $bp-side-nav: 1400px; // PCサイドメニュー表示（ハンバーガーは�
 
 // ---------- CSS変数としても出す（ダークモード切替のため） ----------
 :root {
-  --bg: #{$bg};
-  --bg-soft: #{$bg-soft};
-  --bg-rose: #{$bg-rose};
-  --bg-lav: #{$bg-lav};
-  --card: #{$card};
-  --ink: #{$ink};
-  --ink-soft: #{$ink-soft};
-  --rose: #{$rose};
-  --rose-deep: #{$rose-deep};
-  --rose-pale: #{$rose-pale};
-  --pink: #{$pink};
-  --pink-soft: #{$pink-soft};
-  --lav: #{$lav};
-  --lav-deep: #{$lav-deep};
-  --lav-soft: #{$lav-soft};
-  --line: #{$line};
-  --radius: #{$radius-card};
+    --bg: #{$bg};
+    --bg-soft: #{$bg-soft};
+    --bg-rose: #{$bg-rose};
+    --bg-lav: #{$bg-lav};
+    --card: #{$card};
+    --ink: #{$ink};
+    --ink-soft: #{$ink-soft};
+    --rose: #{$rose};
+    --rose-deep: #{$rose-deep};
+    --rose-pale: #{$rose-pale};
+    --pink: #{$pink};
+    --pink-soft: #{$pink-soft};
+    --lav: #{$lav};
+    --lav-deep: #{$lav-deep};
+    --lav-soft: #{$lav-soft};
+    --line: #{$line};
+    --radius: #{$radius-card};
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #211a24;
-    --bg-soft: #2a202f;
-    --bg-rose: #382535;
-    --bg-lav: #2d2640;
-    --card: #2c2230;
-    --ink: #f4e7f1;
-    --ink-soft: #cbb1c9;
-    --rose: #e3a3c2;
-    --rose-deep: #d8a6de;
-    --rose-pale: #4d334a;
-    --pink: #e3a3c2;
-    --pink-soft: #3c2938;
-    --lav: #bfaee4;
-    --lav-deep: #c2aee6;
-    --lav-soft: #372f4d;
-    --line: #47344a;
-  }
+    :root {
+        --bg: #211a24;
+        --bg-soft: #2a202f;
+        --bg-rose: #382535;
+        --bg-lav: #2d2640;
+        --card: #2c2230;
+        --ink: #f4e7f1;
+        --ink-soft: #cbb1c9;
+        --rose: #e3a3c2;
+        --rose-deep: #d8a6de;
+        --rose-pale: #4d334a;
+        --pink: #e3a3c2;
+        --pink-soft: #3c2938;
+        --lav: #bfaee4;
+        --lav-deep: #c2aee6;
+        --lav-soft: #372f4d;
+        --line: #47344a;
+    }
 }
