@@ -4,77 +4,86 @@
 @use "../common" as *;
 @use "../base" as *;
 
+// 帯本体
 .catch-band {
-    max-width: $wrap;
     position: relative;
+    margin-inline: -1rem;
+    margin-bottom: 100px;
     background: var(--bg);
-    padding: 52px 0;
+}
 
-    &::before,
-    &::after {
-        content: "";
-        position: absolute;
-        left: 0;
-        top: 50%;
-        z-index: 0;
-        width: 100%;
-        background-repeat: no-repeat;
-        background-position: center;
-        background-size: 100% 100%;
-        pointer-events: none;
+// リボン2本（帯の上下にはみ出す。文字より背面）
+.catch-band::before,
+.catch-band::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: -50%;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 100% 100%;
+    pointer-events: none;
+}
+
+.catch-band::before {
+    height: 780px;
+    transform: translateY(-50%);
+    background-image: url("../image/ribbon-before.svg");
+    opacity: 0.32;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 20%, #000 56%);
+    mask-image: linear-gradient(to bottom, transparent 20%, #000 56%);
+}
+
+.catch-band::after {
+    height: 700px;
+    transform: translateY(-50%);
+    background-image: url("../image/ribbon-after.svg");
+    opacity: 0.18;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 20%, #000 56%);
+    mask-image: linear-gradient(to bottom, transparent 20%, #000 56%);
+}
+
+// 帯のテキスト
+.catch-text {
+    position: relative;
+    margin-inline: auto;
+    margin-top: -50px;
+    font-weight: 600;
+    font-family: $font-heading;
+
+    text-align: center;
+    line-height: 2;
+    color: var(--rose-deep);
+
+    z-index: 1;
+}
+
+// SP
+@media (max-width: 820px) {
+    .catch-band {
+        padding: 42px 0;
+    }
+
+    .catch-band::before {
+        height: 400px;
+        transform: translateY(-62%);
         -webkit-mask-image: linear-gradient(
             to bottom,
-            transparent 20%,
-            #000 56%
+            transparent 30%,
+            #000 68%
         );
-        mask-image: linear-gradient(to bottom, transparent 20%, #000 56%);
+        mask-image: linear-gradient(to bottom, transparent 30%, #000 68%);
     }
 
-    &::before {
-        height: 780px;
-        transform: translateY(-50%);
-        background-image: url("/image/ribbon-before.svg");
-        opacity: 0.32;
-    }
-
-    &::after {
-        height: 700px;
-        transform: translateY(-50%);
-        background-image: url("/image/ribbon-after.svg");
-        opacity: 0.18;
-    }
-
-    .section__title {
-        position: relative;
-        margin: 0;
-        font-size: clamp(19px, 3vw, 26px);
-        line-height: 1.9;
-        color: var(--rose-deep);
-        text-align: center;
-        z-index: 1;
-    }
-
-    @media (max-width: 820px) {
-        padding: 42px 0;
-
-        &::before {
-            height: 400px;
-            transform: translateY(-62%);
-        }
-
-        &::after {
-            height: 350px;
-            transform: translateY(-60%);
-        }
-
-        &::before,
-        &::after {
-            -webkit-mask-image: linear-gradient(
-                to bottom,
-                transparent 30%,
-                #000 68%
-            );
-            mask-image: linear-gradient(to bottom, transparent 30%, #000 68%);
-        }
+    .catch-band::after {
+        height: 350px;
+        transform: translateY(-60%);
+        -webkit-mask-image: linear-gradient(
+            to bottom,
+            transparent 30%,
+            #000 68%
+        );
+        mask-image: linear-gradient(to bottom, transparent 30%, #000 68%);
     }
 }

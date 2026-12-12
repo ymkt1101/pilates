@@ -1,3 +1,72 @@
 // _instructor.scss — TODO: ver3.5 のカンプを見ながらここに書く。
 // ブロック名はカンプの既存クラスを引き継ぐ。JSで触る場所は data- 属性で分ける。
-@use '../common' as *;
+@use "../common" as *;
+@use "../base";
+
+.instructor {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+
+    &__photo {
+        position: relative;
+        aspect-ratio: 4/3;
+        object-position: center 50%;
+        margin-bottom: 0;
+
+        & img {
+            border-radius: $radius-photo;
+        }
+        ::before {
+            content: "";
+            position: absolute;
+        }
+    }
+
+    &__copy {
+        display: inline-block;
+        line-height: 1.5;
+    }
+
+    &__list {
+    }
+}
+
+.insta {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    background-color: $card;
+    padding: 32px;
+}
+
+.insta__logo {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    & svg {
+        display: block;
+        width: 30px;
+        height: 30px;
+        fill: var(--rose-deep);
+    }
+    & p {
+        line-height: 1.4;
+    }
+}
+
+.insta__cards {
+    width: 100%;
+    & ul {
+        width: 60%x;
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+    }
+
+    & li {
+        max-width: 100%;
+        gap: 30px;
+    }
+}

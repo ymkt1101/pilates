@@ -1,3 +1,189 @@
 // _menu.scss — TODO: ver3.5 のカンプを見ながらここに書く。
 // ブロック名はカンプの既存クラスを引き継ぐ。JSで触る場所は data- 属性で分ける。
-@use '../common' as *;
+@use "../common" as *;
+@use "../base";
+
+// 中身のまとまり（背景など全体の見た目はここに寄せる）
+.menu__nav {
+    width: 100%;
+    min-width: min(300px, 100%);
+    max-width: 500px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    box-shadow: 0 24px 60px rgba(90, 50, 110, 0.22);
+    padding: 28px 28px 30px;
+}
+
+// 見出し「メニュー」
+.nav__title {
+    font-family: var(--font-head);
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.3;
+    margin: 0 0 8px;
+}
+
+// メニューのリンク一覧
+.nav__panel {
+    ul {
+        display: flex;
+        flex-direction: column;
+        margin-top: 12px;
+    }
+
+    li a {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        text-decoration: none;
+        color: var(--ink);
+        font-weight: 500;
+        font-size: 17px;
+        line-height: 1.5;
+        padding: 13px 6px;
+        border-bottom: 1px solid var(--line);
+
+        // 端の「>」
+        &::after {
+            content: "";
+            width: 8px;
+            height: 8px;
+            border-top: 1px solid var(--rose);
+            border-right: 1px solid var(--rose);
+            transform: rotate(45deg);
+            flex: none;
+        }
+
+        &:hover,
+        &:focus-visible {
+            color: var(--rose-deep);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--lav-deep);
+            outline-offset: 2px;
+            border-radius: 8px;
+        }
+    }
+
+    li:last-child a {
+        border-bottom: none;
+    }
+}
+
+// 体験レッスンの案内枠
+.trial__info {
+    margin-top: 22px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    padding: 18px;
+
+    p {
+        margin: 0 0 4px;
+        font-size: 13px;
+        color: var(--ink-soft);
+        line-height: 1.7;
+    }
+
+    strong {
+        display: block;
+        font-family: var(--font-head);
+        font-size: 17px;
+        color: var(--rose-deep);
+        margin-bottom: 12px;
+    }
+
+    a {
+        display: block;
+        text-align: center;
+        text-decoration: none;
+        color: #fff;
+        font-weight: 600;
+        padding: 14px 20px;
+        border-radius: 999px;
+        background: linear-gradient(90deg, var(--pink), var(--lav));
+    }
+}
+
+// 小さい画面
+@media (max-width: 560px) {
+    .menu__nav {
+        border-radius: 24px;
+        padding: 24px 20px 26px;
+    }
+    .nav__panel li a {
+        font-size: 16px;
+        padding: 12px 4px;
+    }
+}
+
+//ピラティスとは？
+// パネル本体
+.menu__pilates {
+    width: 100%;
+    max-width: 920px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    box-shadow: 0 24px 60px rgba(90, 50, 110, 0.22);
+    padding: 30px 34px 34px;
+}
+
+.pilates__main {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 32px;
+    align-items: top;
+}
+
+.pilates__text {
+    p {
+        color: var(--ink-soft);
+        margin-bottom: 1rem;
+    }
+
+    strong {
+        color: var(--rose-deep);
+    }
+}
+
+// 写真側
+.pilates__image {
+    margin: 0;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 28px;
+    padding: 18px 18px 14px;
+
+    img {
+        width: 100%;
+        aspect-ratio: 10 / 9;
+        object-fit: cover;
+        border-radius: 18px;
+    }
+
+    figcaption {
+        font-size: 12.5px;
+        color: var(--ink-soft);
+        line-height: 1.7;
+        margin-top: 12px;
+    }
+}
+
+// 狭い画面では縦積み
+@media (max-width: 820px) {
+    .pilates__main {
+        grid-template-columns: 1fr;
+        gap: 28px;
+    }
+}
+
+@media (max-width: 560px) {
+    .menu__pilates {
+        border-radius: 24px;
+        padding: 24px 20px 26px;
+    }
+}

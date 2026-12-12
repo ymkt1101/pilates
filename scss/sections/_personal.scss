@@ -1,3 +1,87 @@
 // _personal.scss — TODO: ver3.5 のカンプを見ながらここに書く。
 // ブロック名はカンプの既存クラスを引き継ぐ。JSで触る場所は data- 属性で分ける。
-@use '../common' as *;
+@use "../common" as *;
+@use "../base";
+
+.personal {
+    &__info {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+        width: 100%;
+        padding-bottom: $block-gap-pc;
+    }
+
+    .section__title {
+        text-align: left;
+        line-height: 1.5;
+    }
+
+    .section__lead {
+        text-align: left;
+    }
+
+    &__img {
+        width: 100%;
+
+        & img {
+            border-radius: $radius-photo;
+        }
+    }
+
+    &__value {
+        width: 100%;
+        padding: 1rem;
+        margin-bottom: 24px;
+        background: $lav-soft;
+        border-radius: $radius-card;
+
+        &-head {
+            display: flex;
+            justify-content: space-between;
+            padding-block: 3rem;
+
+            @media (max-width: $bp-sp-func) {
+                display: block;
+                line-height: 1.75;
+            }
+        }
+
+        &-title {
+            font-weight: 500;
+        }
+
+        &-list {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 1rem;
+            padding-bottom: 1rem;
+
+            @media (max-width: $bp-sp-func) {
+                display: block;
+                padding-bottom: 0.5rem;
+            }
+
+            & li {
+                padding: 1rem;
+                margin-bottom: 1rem;
+                border: 1px solid $line;
+                border-radius: $radius-card;
+                background: $card;
+            }
+        }
+
+        &-name {
+            line-height: 1.75;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid $line;
+            font-weight: 500;
+            color: $ink-soft;
+        }
+
+        &-text {
+            padding-top: 0.5rem;
+            font-size: 14px;
+        }
+    }
+}

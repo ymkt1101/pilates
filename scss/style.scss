@@ -4,13 +4,14 @@
 @use "reset";
 @use "common";
 @use "base";
+@use "sections/header";
 @use "sections/hero";
 @use "sections/catch-band";
-@use "sections/foryou";
+@use "sections/worries";
 @use "sections/approach";
 @use "sections/personal";
 @use "sections/instructor";
-@use "sections/flow";
+@use "sections/trial";
 @use "sections/faq";
 @use "sections/maternity";
 @use "sections/access";

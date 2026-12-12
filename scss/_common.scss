@@ -40,13 +40,15 @@ $line-ink: #f7fff9;
 $maternity-ink: #b45f8b;
 
 // ---------- フォント ----------
-$font-heading: "Shippori Mincho", serif; // 見出し（weight 600、行間 1.5）
-$font-body: "Zen Kaku Gothic New", sans-serif; // 本文（16px、行間 1.9）
+$font-heading:
+    "Shippori Mincho", "Hiragino Mincho ProN", serif; // 見出し（weight 600、行間 1.5）
+$font-body:
+    "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", sans-serif; // 本文（16px、行間 1.9）
 
 // ---------- レイアウト・余白 ----------
 $wrap: 1080px; // 中央カラム .wrap（左右 padding 16px を含む）
-$section-pad-pc: 80px;
-$section-pad-sp: 60px;
+$section-pad-pc: 160px;
+$section-pad-sp: 100px;
 $block-gap-pc: 48px; // セクション内の大きなブロック間（PC）
 $scroll-margin-pc: 96px;
 $scroll-margin-sp: 84px;
@@ -62,6 +64,7 @@ $bp-sp-func: 640px; // スマホ機能（体験フロー2×2アコーディオ�
 $bp-tint: 1000px; // 中央カラムの外側に tint を出す境界
 $bp-side-nav: 1400px; // PCサイドメニュー表示（ハンバーガーは隠す）
 // 局所（部品ごとの調整用）: 900 / 760 / 560 / 520 / 480 / 400 / 380px
+$bp--menu: 500px;
 
 // ---------- CSS変数としても出す（ダークモード切替のため） ----------
 :root {
@@ -84,23 +87,23 @@ $bp-side-nav: 1400px; // PCサイドメニュー表示（ハンバーガーは�
     --radius: #{$radius-card};
 }
 
-@media (prefers-color-scheme: dark) {
-    :root {
-        --bg: #211a24;
-        --bg-soft: #2a202f;
-        --bg-rose: #382535;
-        --bg-lav: #2d2640;
-        --card: #2c2230;
-        --ink: #f4e7f1;
-        --ink-soft: #cbb1c9;
-        --rose: #e3a3c2;
-        --rose-deep: #d8a6de;
-        --rose-pale: #4d334a;
-        --pink: #e3a3c2;
-        --pink-soft: #3c2938;
-        --lav: #bfaee4;
-        --lav-deep: #c2aee6;
-        --lav-soft: #372f4d;
-        --line: #47344a;
-    }
-}
+// @media (prefers-color-scheme: dark) {
+//     :root {
+//         --bg: #211a24;
+//         --bg-soft: #2a202f;
+//         --bg-rose: #382535;
+//         --bg-lav: #2d2640;
+//         --card: #2c2230;
+//         --ink: #f4e7f1;
+//         --ink-soft: #cbb1c9;
+//         --rose: #e3a3c2;
+//         --rose-deep: #d8a6de;
+//         --rose-pale: #4d334a;
+//         --pink: #e3a3c2;
+//         --pink-soft: #3c2938;
+//         --lav: #bfaee4;
+//         --lav-deep: #c2aee6;
+//         --lav-soft: #372f4d;
+//         --line: #47344a;
+//     }
+// }
