@@ -6,7 +6,7 @@
 .personal {
     &__info {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: 40% 60%;
         gap: 1rem;
         width: 100%;
         padding-bottom: $block-gap-pc;
@@ -26,6 +26,8 @@
 
         & img {
             border-radius: $radius-photo;
+            object-fit: cover;
+            object-position: center;
         }
     }
 
@@ -33,7 +35,7 @@
         width: 100%;
         padding: 1rem;
         margin-bottom: 24px;
-        background: $lav-soft;
+        background: $card;
         border-radius: $radius-card;
 
         &-head {

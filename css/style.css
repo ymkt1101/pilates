@@ -380,7 +380,7 @@ th {
   --bg-soft: #fdf3f7;
   --bg-rose: #f9e8f1;
   --bg-lav: #efe9f8;
-  --card: #fffafb;
+  --card: #fcf5f9;
   --ink: #443642;
   --ink-soft: #7d6876;
   --rose: #d78dab;
@@ -420,10 +420,23 @@ h3 {
   font-size: clamp(18px, 2.2vw, 22px);
 }
 
-p {
+p,
+figcaption {
   font-size: 16px;
   line-height: 1.75;
   color: #7d6876;
+}
+
+figcaption {
+  font-size: 12px;
+}
+
+summary {
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
 }
 
 .wrap {
@@ -441,6 +454,8 @@ section {
 
 img {
   width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
 }
 
 .accent {
@@ -717,6 +732,19 @@ header {
   display: grid;
   place-items: center;
 }
+.worries__card-media::before {
+  position: absolute;
+  content: "";
+  display: block;
+  width: 45%;
+  height: auto;
+  aspect-ratio: 1;
+  background: #efe9f8;
+  border-radius: 18px;
+  top: 50%;
+  right: 50%;
+  transform: translateY(-50%);
+}
 .worries__card-image {
   position: relative;
   width: 100%;
@@ -747,9 +775,114 @@ header {
     height: 100px;
   }
 }
-.personal__info {
+.approach {
+  max-width: 1080px;
+  margin-inline: auto;
+}
+.approach .section____head {
+  margin-bottom: 48px;
+}
+.approach .section__title {
+  margin-bottom: 0;
+}
+.approach__head {
+  position: relative;
+  padding-left: 1rem;
+  line-height: 1.75;
+  align-items: baseline;
+  justify-content: space-between;
+}
+.approach__head h3 {
+  letter-spacing: 2.8px;
+  padding-bottom: 0.3rem;
+}
+.approach__head .section__lead {
+  text-align: left;
+  margin-bottom: 1rem;
+}
+.approach__head::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 100%;
+  background: #7d6876;
+  border-radius: 2px;
+}
+.approach__duration {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  padding-block: 0.2rem;
+  border-top: 1px solid #f0dce9;
+  border-bottom: 1px solid #f0dce9;
+}
+.approach__cards {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+.approach__card {
+  padding: 1rem;
+  background: #fcf5f9;
+  border-radius: 28px;
+  margin-bottom: 1rem;
+}
+.approach__card figure {
+  display: block;
+  margin-bottom: 1rem;
+}
+.approach__card figure img {
+  width: 100%;
+  margin-bottom: 0.5rem;
+  border-radius: 28px;
+}
+.approach__card figure image-before, .approach__card figure image-after {
+  width: 50%;
+}
+.approach__voice {
+  font-size: 14px;
+  padding: 0.5rem;
+}
+.approach__more {
+  text-align: center;
+  margin-top: 24px;
+}
+.approach__more summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 6px 4px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #8468b3;
+  border-radius: 0;
+  color: #8468b3;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  list-style: none;
+}
+.approach__more summary::-webkit-details-marker {
+  display: none;
+}
+.approach__more summary::after {
+  content: "∨";
+  font-size: 12px;
+  transition: transform 0.2s ease;
+}
+.approach__more[open] > summary::after {
+  transform: rotate(180deg);
+}
+.approach__more > *:not(summary) {
+  text-align: left;
+  margin-top: 24px;
+}
+
+.personal__info {
+  display: grid;
+  grid-template-columns: 40% 60%;
   gap: 1rem;
   width: 100%;
   padding-bottom: 48px;
@@ -766,12 +899,16 @@ header {
 }
 .personal__img img {
   border-radius: 18px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
 }
 .personal__value {
   width: 100%;
   padding: 1rem;
   margin-bottom: 24px;
-  background: #e9e2f7;
+  background: #fcf5f9;
   border-radius: 28px;
 }
 .personal__value-head {
@@ -805,7 +942,7 @@ header {
   margin-bottom: 1rem;
   border: 1px solid #f0dce9;
   border-radius: 28px;
-  background: #fffafb;
+  background: #fcf5f9;
 }
 .personal__value-name {
   line-height: 1.75;
@@ -823,6 +960,9 @@ header {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 40px;
+}
+.instructor__text.section__lead {
+  text-align: left;
 }
 .instructor__photo {
   position: relative;
@@ -845,8 +985,10 @@ header {
 .insta {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  background-color: #fffafb;
-  padding: 32px;
+  background-color: #fcf5f9;
+  padding: 1rem;
+  border-radius: 12px;
+  margin-bottom: 160px;
 }
 
 .insta__logo {
@@ -879,16 +1021,53 @@ header {
   gap: 30px;
 }
 
+.trial .section__title {
+  line-height: 2;
+  margin-bottom: 0;
+}
+.trial .section__lead {
+  line-height: 1.75;
+}
 .trial__flow {
   width: 100%;
 }
 .trial__flow-card {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 1rem;
+  gap: 2rem;
+  counter-reset: step;
 }
-.trial__flow-cardli {
-  border: 1px solid #f0dce9;
+.trial__flow-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 11%;
+  right: 11%;
+  height: 1px;
+  background: #f0dce9;
+}
+.trial__flow-card li {
+  counter-increment: step;
+}
+.trial__flow-card li::before {
+  content: "0" counter(step);
+  position: relative;
+  display: flex;
+  width: 34px;
+  height: 34px;
+  margin-block: -17px 18px;
+  margin-inline: auto;
+  border-radius: 50%;
+  border: 1.5px solid #c9acc6;
+  color: #6b4768;
+  background: #fefcfb;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
 }
 .trial__flow-card li img {
   width: 100%;
@@ -896,6 +1075,23 @@ header {
   -o-object-fit: cover;
      object-fit: cover;
   border-radius: var(--radius) var(--radius) 0 0;
+}
+.trial__flow-card li img::before {
+  content: "";
+}
+.trial__card-title, .trial__card-text {
+  padding: 0.5rem;
+}
+.trial__card-title {
+  font-family: "Shippori Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(14px, 2.2vw, 18px);
+  font-weight: 500;
+  padding-block: 1rem;
+  letter-spacing: 0.1rem;
+}
+.trial__card-text {
+  border-top: 1px solid #f0dce9;
+  line-height: 1.75;
 }
 
 .maternity svg {

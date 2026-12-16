@@ -1,14 +1,12 @@
 // _common.scss — デザイントークン（ver3.5 実測）
-// 出典: files/design-tokens-ver3-5.md（2026-11-18 作成）
-// 値がカンプとずれたら、こちらを正として直していく想定。
-// Dart Sass 用。使う側は `@use 'common' as *;` で読み込む。
 
 // ---------- カラー（ライトモード） ----------
 $bg: #fefcfb; // 地色
 $bg-soft: #fdf3f7; // 中央カラムの外側（1000px以上）
 $bg-rose: #f9e8f1; // 薄いピンクの面
 $bg-lav: #efe9f8; // 薄いラベンダーの面
-$card: #fffafb; // カード地
+// $card: #fffafb; // カード地
+$card: #fcf5f9;
 $ink: #443642; // 本文
 $ink-soft: #7d6876; // 柔らかい本文・注記
 $rose: #d78dab; // 濃いめピンク

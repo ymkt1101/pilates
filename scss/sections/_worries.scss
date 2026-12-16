@@ -24,17 +24,19 @@
             display: grid;
             place-items: center;
 
-            // &::before {
-            //     position: absolute;
-            //     content: "";
-            //     display: block;
-            //     width: 80px;
-            //     height: 80px;
-            //     background: $bg-lav;
-            //     border-radius: $radius-photo;
-            //     top: 50%;
-            //     transform: translateY(-50%);
-            // }
+            &::before {
+                position: absolute;
+                content: "";
+                display: block;
+                width: 45%;
+                height: auto;
+                aspect-ratio: 1;
+                background: $bg-lav;
+                border-radius: $radius-photo;
+                top: 50%;
+                right: 50%;
+                transform: translateY(-50%);
+            }
         }
 
         &-image {

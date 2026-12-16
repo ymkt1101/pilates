@@ -3,3 +3,129 @@
 // このファイルにアプローチ3ステップと ba-card をまとめる。
 // TODO: ver3.5 のカンプを見ながらここに書く。JSで触る場所は data- 属性で分ける。
 @use "../common" as *;
+@use "../base";
+
+.approach {
+    max-width: $wrap;
+    margin-inline: auto;
+
+    .section__ {
+        &__head {
+            margin-bottom: $block-gap-pc;
+        }
+        &title {
+            margin-bottom: 0;
+        }
+    }
+
+    &__head {
+        position: relative;
+        padding-left: 1rem;
+        line-height: 1.75;
+        align-items: baseline;
+        justify-content: space-between;
+
+        & h3 {
+            letter-spacing: 2.8px;
+            padding-bottom: 0.3rem;
+        }
+
+        .section__lead {
+            text-align: left;
+            margin-bottom: 1rem;
+        }
+
+        &::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 3px;
+            height: 100%;
+            background: $ink-soft;
+            border-radius: 2px;
+        }
+    }
+
+    &__duration {
+        display: flex;
+        gap: 1rem;
+        align-items: center;
+        padding-block: 0.2rem;
+        border-top: 1px solid $line;
+        border-bottom: 1px solid $line;
+    }
+
+    &__cards {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    &__card {
+        padding: 1rem;
+        background: $card;
+        border-radius: $radius-card;
+        margin-bottom: 1rem;
+
+        & figure {
+            display: block;
+            margin-bottom: 1rem;
+
+            & img {
+                width: 100%;
+                margin-bottom: 0.5rem;
+                border-radius: $radius-card;
+            }
+            & image-before,
+            & image-after {
+                width: 50%;
+            }
+        }
+    }
+
+    &__voice {
+        font-size: 14px;
+        padding: 0.5rem;
+    }
+
+    &__more {
+        text-align: center;
+        margin-top: 24px;
+
+        summary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.2rem;
+            padding: 6px 4px;
+            background: transparent;
+            border: none;
+            border-bottom: 1px solid $lav-deep;
+            border-radius: 0;
+            color: $lav-deep;
+            font-size: 14px;
+            font-weight: 500;
+            cursor: pointer;
+            list-style: none;
+
+            &::-webkit-details-marker {
+                display: none;
+            }
+
+            &::after {
+                content: "∨";
+                font-size: 12px;
+                transition: transform 0.2s ease;
+            }
+        }
+
+        &[open] > summary::after {
+            transform: rotate(180deg);
+        }
+
+        > *:not(summary) {
+            text-align: left;
+            margin-top: 24px;
+        }
+    }
+}
