@@ -3,6 +3,7 @@
 // ---------- カラー（ライトモード） ----------
 $bg: #fefcfb; // 地色
 $bg-soft: #fdf3f7; // 中央カラムの外側（1000px以上）
+$bg-out: #e9e2ee;
 $bg-rose: #f9e8f1; // 薄いピンクの面
 $bg-lav: #efe9f8; // 薄いラベンダーの面
 // $card: #fffafb; // カード地
@@ -45,6 +46,7 @@ $font-body:
 
 // ---------- レイアウト・余白 ----------
 $wrap: 1080px; // 中央カラム .wrap（左右 padding 16px を含む）
+$content-pc: 700px;
 $section-pad-pc: 160px;
 $section-pad-sp: 100px;
 $block-gap-pc: 48px; // セクション内の大きなブロック間（PC）

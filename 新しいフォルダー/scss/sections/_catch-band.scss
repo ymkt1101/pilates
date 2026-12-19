@@ -1,0 +1,98 @@
+// _catch-band.scss — ヒーロー直下のキャッチ帯
+// TODO: ver3.5 のカンプを見ながらここに書く。波のあしらいは帯の中に収める方向で検討中（SPは位置を先に直す方針）。
+// 波の色 #f3cee0 は For You ラベルと同系色なので、見え方を確認してから決める。
+@use "../common" as *;
+@use "../base" as *;
+
+// 帯本体
+.catch-band {
+    position: relative;
+    margin-inline: -1rem;
+    margin-bottom: 100px;
+    background: var(--bg);
+}
+
+// リボン2本（帯の上下にはみ出す。文字より背面）
+.catch-band {
+    background: #f3edf8; /* 余白より一段淡いラベンダー */
+    padding: 56px 24px; /* 上下は広めに */
+    text-align: center;
+}
+
+// .catch-band::before,
+// .catch-band::after {
+//     content: "";
+//     position: absolute;
+//     left: 0;
+//     top: -50%;
+//     width: 100%;
+//     background-repeat: no-repeat;
+//     background-position: center;
+//     background-size: 100% 100%;
+//     pointer-events: none;
+// }
+
+// // .catch-band::before {
+// //     height: 780px;
+// //     transform: translateY(-50%);
+// //     background-image: <svg viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true">
+//     <path d="M0,60 C300,10 700,120 1200,40 L1200,160 L0,160 Z" fill="#ebe2f3"/>
+//     <path d="M0,90 C350,40 750,140 1200,70 L1200,160 L0,160 Z" fill="#f3edf8"/>
+//   </svg>;
+// //     opacity: 0.32;
+// //     -webkit-mask-image: linear-gradient(to bottom, transparent 20%, #000 56%);
+// //     mask-image: linear-gradient(to bottom, transparent 20%, #000 56%);
+// // }
+
+// .catch-band::after {
+//     height: 700px;
+//     transform: translateY(-50%);
+//     background-image: url("../image/ribbon-after.svg");
+//     opacity: 0.18;
+//     -webkit-mask-image: linear-gradient(to bottom, transparent 20%, #000 56%);
+//     mask-image: linear-gradient(to bottom, transparent 20%, #000 56%);
+// }
+
+// 帯のテキスト
+.catch-text {
+    position: relative;
+    margin: 0;
+    margin-top: -50px;
+    font-weight: 600;
+    font-family: $font-heading;
+    color: #7a5a8c;
+    text-align: center;
+    line-height: 2;
+    color: var(--rose-deep);
+
+    z-index: 1;
+}
+
+// SP
+@media (max-width: 820px) {
+    .catch-band {
+        padding: 42px 0;
+    }
+
+    .catch-band::before {
+        height: 400px;
+        transform: translateY(-62%);
+        -webkit-mask-image: linear-gradient(
+            to bottom,
+            transparent 30%,
+            #000 68%
+        );
+        mask-image: linear-gradient(to bottom, transparent 30%, #000 68%);
+    }
+
+    .catch-band::after {
+        height: 350px;
+        transform: translateY(-60%);
+        -webkit-mask-image: linear-gradient(
+            to bottom,
+            transparent 30%,
+            #000 68%
+        );
+        mask-image: linear-gradient(to bottom, transparent 30%, #000 68%);
+    }
+}

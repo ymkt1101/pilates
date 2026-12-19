@@ -8,9 +8,10 @@ header {
     width: $wrap;
     display: flex;
     margin-inline: auto;
-    padding-block: 2rem;
+    padding: 2rem;
     align-items: center;
     justify-content: space-between;
+    background: $bg;
 
     @media (max-width: 800px) {
         width: 100%;

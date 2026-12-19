@@ -1,3 +1,34 @@
 // _faq.scss — TODO: ver3.5 のカンプを見ながらここに書く。
 // ブロック名はカンプの既存クラスを引き継ぐ。JSで触る場所は data- 属性で分ける。
-@use '../common' as *;
+@use "../common" as *;
+@use "../base";
+
+.faq {
+    width: $bp-main;
+    margin-inline: auto;
+
+    & .section__head {
+        margin-bottom: $block-gap-pc;
+        padding-bottom: $block-gap-pc;
+        border-bottom: 1px solid $line;
+    }
+
+    &__q {
+        position: relative;
+        padding: 1rem;
+        line-height: 1.75;
+        border-bottom: 1px solid $line;
+
+        ::after {
+            position: absolute;
+            content: "∨";
+            font-size: 0.8rem;
+            transition: transform 0.2s ease;
+            right: 1rem;
+        }
+    }
+
+    &__a {
+        padding: 2rem;
+    }
+}

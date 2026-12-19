@@ -3,9 +3,13 @@
 @use "../common" as *;
 @use "../base";
 
-.maternity svg {
-    display: block;
-    width: 30px;
-    height: 30px;
-    fill: #d6a6cb;
+.maternity {
+    width: $bp-main;
+    margin-inline: auto;
+    & svg {
+        display: block;
+        width: 30px;
+        height: 30px;
+        fill: #d6a6cb;
+    }
 }

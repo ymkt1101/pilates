@@ -1,0 +1,1280 @@
+@charset "UTF-8";
+/*! destyle.css v4.0.1 | MIT License | https://github.com/nicolas-cusan/destyle.css */
+/* Reset box-model and set borders */
+/* ============================================ */
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  border-style: solid;
+  border-width: 0;
+  min-width: 0;
+}
+
+/* Document */
+/* ============================================ */
+/**
+ * 1. Correct the line height in all browsers.
+ * 2. Prevent adjustments of font size after orientation changes in iOS.
+ * 3. Remove gray overlay on links for iOS.
+ */
+html {
+  line-height: 1.15; /* 1 */
+  -webkit-text-size-adjust: 100%; /* 2 */
+  -webkit-tap-highlight-color: transparent; /* 3*/
+}
+
+/* Sections */
+/* ============================================ */
+/**
+ * Remove the margin in all browsers.
+ */
+body {
+  margin: 0;
+}
+
+/**
+ * Render the `main` element consistently in IE.
+ */
+main {
+  display: block;
+}
+
+/* Vertical rhythm */
+/* ============================================ */
+p,
+table,
+blockquote,
+address,
+pre,
+iframe,
+form,
+figure,
+dl {
+  margin: 0;
+}
+
+/* Headings */
+/* ============================================ */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+  margin: 0;
+}
+
+/* Lists (enumeration) */
+/* ============================================ */
+ul,
+ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* Lists (definition) */
+/* ============================================ */
+dt {
+  font-weight: bold;
+}
+
+dd {
+  margin-left: 0;
+}
+
+/* Grouping content */
+/* ============================================ */
+/**
+ * 1. Add the correct box sizing in Firefox.
+ * 2. Show the overflow in Edge and IE.
+ */
+hr {
+  box-sizing: content-box; /* 1 */
+  height: 0; /* 1 */
+  overflow: visible; /* 2 */
+  border-top-width: 1px;
+  margin: 0;
+  clear: both;
+  color: inherit;
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+pre {
+  font-family: monospace, monospace; /* 1 */
+  font-size: inherit; /* 2 */
+}
+
+address {
+  font-style: inherit;
+}
+
+/* Text-level semantics */
+/* ============================================ */
+/**
+ * Remove the gray background on active links in IE 10.
+ */
+a {
+  background-color: transparent;
+  text-decoration: none;
+  color: inherit;
+}
+
+/**
+ * 1. Remove the bottom border in Chrome 57-
+ * 2. Add the correct text decoration in Chrome, Edge, IE, Opera, and Safari.
+ */
+abbr[title] {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted; /* 2 */
+}
+
+/**
+ * Add the correct font weight in Chrome, Edge, and Safari.
+ */
+b,
+strong {
+  font-weight: bolder;
+}
+
+/**
+ * 1. Correct the inheritance and scaling of font size in all browsers.
+ * 2. Correct the odd `em` font sizing in all browsers.
+ */
+code,
+kbd,
+samp {
+  font-family: monospace, monospace; /* 1 */
+  font-size: inherit; /* 2 */
+}
+
+/**
+ * Add the correct font size in all browsers.
+ */
+small {
+  font-size: 80%;
+}
+
+/**
+ * Prevent `sub` and `sup` elements from affecting the line height in
+ * all browsers.
+ */
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/* Replaced content */
+/* ============================================ */
+/**
+ * Prevent vertical alignment issues.
+ */
+svg,
+img,
+embed,
+object,
+iframe {
+  vertical-align: bottom;
+}
+
+/* Forms */
+/* ============================================ */
+/**
+ * Reset form fields to make them styleable.
+ * 1. Make form elements stylable across systems iOS especially.
+ * 2. Inherit text-transform from parent.
+ */
+button,
+input,
+optgroup,
+select,
+textarea {
+  -webkit-appearance: none; /* 1 */
+  -moz-appearance: none;
+       appearance: none;
+  vertical-align: middle;
+  color: inherit;
+  font: inherit;
+  background: transparent;
+  padding: 0;
+  margin: 0;
+  border-radius: 0;
+  text-align: inherit;
+  text-transform: inherit; /* 2 */
+}
+
+/**
+ * Correct cursors for clickable elements.
+ */
+button,
+[type=button],
+[type=reset],
+[type=submit] {
+  cursor: pointer;
+}
+
+button:disabled,
+[type=button]:disabled,
+[type=reset]:disabled,
+[type=submit]:disabled {
+  cursor: default;
+}
+
+/**
+ * Improve outlines for Firefox and unify style with input elements & buttons.
+ */
+:-moz-focusring {
+  outline: auto;
+}
+
+select:disabled {
+  opacity: inherit;
+}
+
+/**
+ * Remove padding
+ */
+option {
+  padding: 0;
+}
+
+/**
+ * Reset to invisible
+ */
+fieldset {
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+/**
+ * Add the correct vertical alignment in Chrome, Firefox, and Opera.
+ */
+progress {
+  vertical-align: baseline;
+}
+
+/**
+ * Remove the default vertical scrollbar in IE 10+.
+ */
+textarea {
+  overflow: auto;
+}
+
+/**
+ * Correct the cursor style of increment and decrement buttons in Chrome.
+ */
+[type=number]::-webkit-inner-spin-button,
+[type=number]::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/**
+ * Correct the outline style in Safari.
+ */
+[type=search] {
+  outline-offset: -2px; /* 1 */
+}
+
+/**
+ * Remove the inner padding in Chrome and Safari on macOS.
+ */
+[type=search]::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/**
+ * 1. Correct the inability to style clickable types in iOS and Safari.
+ * 2. Fix font inheritance.
+ */
+::-webkit-file-upload-button {
+  -webkit-appearance: button; /* 1 */
+  font: inherit; /* 2 */
+}
+
+/**
+ * Fix appearance for Firefox
+ */
+[type=number] {
+  -moz-appearance: textfield;
+}
+
+/**
+ * Clickable labels
+ */
+label[for] {
+  cursor: pointer;
+}
+
+/* Interactive */
+/* ============================================ */
+/*
+ * Add the correct display in Edge, IE 10+, and Firefox.
+ */
+details {
+  display: block;
+}
+
+/*
+ * Add the correct display in all browsers.
+ */
+summary {
+  display: list-item;
+}
+
+/*
+ * Remove outline for editable content.
+ */
+[contenteditable]:focus {
+  outline: auto;
+}
+
+/* Tables */
+/* ============================================ */
+/**
+1. Correct table border color inheritance in all Chrome and Safari.
+*/
+table {
+  border-color: inherit; /* 1 */
+  border-collapse: collapse;
+}
+
+caption {
+  text-align: left;
+}
+
+td,
+th {
+  vertical-align: top;
+  padding: 0;
+}
+
+th {
+  text-align: left;
+  font-weight: bold;
+}
+
+:root {
+  --bg: #fefcfb;
+  --bg-soft: #fdf3f7;
+  --bg-rose: #f9e8f1;
+  --bg-lav: #efe9f8;
+  --card: #fcf5f9;
+  --ink: #443642;
+  --ink-soft: #7d6876;
+  --rose: #d78dab;
+  --rose-deep: #96619e;
+  --rose-pale: #f3cee0;
+  --pink: #eba9c6;
+  --pink-soft: #fbe3ee;
+  --lav: #b7a3dd;
+  --lav-deep: #8468b3;
+  --lav-soft: #e9e2f7;
+  --line: #f0dce9;
+  --radius: 28px;
+}
+
+body {
+  margin-inline: 1rem;
+  background: #e9e2f7;
+  color: #443642;
+  font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", sans-serif;
+}
+
+h1 {
+  font-size: clamp(12px, 2.2vw, 14px);
+  font-weight: 500;
+  margin-bottom: 12px;
+  color: #7d6876;
+  letter-spacing: 1.5px;
+  line-height: 1.7;
+}
+
+h2 {
+  font-family: "Shippori Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(24px, 3vw, 32px);
+}
+
+h3 {
+  font-size: clamp(18px, 2.2vw, 22px);
+}
+
+p,
+figcaption {
+  font-size: 16px;
+  line-height: 1.75;
+  color: #7d6876;
+}
+
+figcaption {
+  font-size: 12px;
+}
+
+summary {
+  list-style: none;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+.wrap {
+  max-width: 1080px;
+  padding: 1rem;
+  margin-inline: auto;
+  background: #fefcfb;
+}
+
+.phrase {
+  display: inline-block;
+}
+
+section {
+  margin-bottom: 160px;
+}
+
+img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.accent {
+  font-weight: 600;
+  color: #96619e;
+}
+
+.btn__cta {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+.btn__cta::after {
+  content: "→";
+}
+
+.section__head {
+  margin-bottom: 2rem;
+  text-wrap: balance;
+}
+
+.section__title {
+  text-align: center;
+  line-height: 2;
+  margin-bottom: 1rem;
+}
+
+.section__lead {
+  font-size: 16px;
+  text-align: center;
+}
+
+.note {
+  font-size: 0.8rem;
+  line-height: 1.75;
+}
+.note::before {
+  content: "※";
+}
+
+header {
+  text-align: center;
+}
+
+.header {
+  width: 1080px;
+  display: flex;
+  margin-inline: auto;
+  padding: 2rem;
+  align-items: center;
+  justify-content: space-between;
+  background: #fefcfb;
+}
+@media (max-width: 800px) {
+  .header {
+    width: 100%;
+  }
+}
+.header__logo {
+  font-family: "Shippori Mincho", "Hiragino Mincho ProN", serif;
+  letter-spacing: 0.08em;
+}
+.header__nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  border: 3px solid #e9e2f7;
+}
+.header__nav span,
+.header__nav span::before,
+.header__nav span::after {
+  display: block;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: #b7a3dd;
+  transition: all 0.5s;
+}
+.header__nav span {
+  position: relative;
+  margin-inline: auto;
+}
+.header__nav span::before,
+.header__nav span::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+.header__nav span::before {
+  top: -10px;
+}
+.header__nav span::after {
+  top: 10px;
+}
+
+.hero__title {
+  font-weight: 600;
+}
+
+.menu__nav,
+.menu__pilates {
+  display: none;
+}
+
+.hero {
+  max-width: 1080px;
+  margin-inline: auto;
+  padding: 0;
+  margin-bottom: 0;
+}
+.hero__title {
+  line-height: 1.4;
+}
+.hero__title-accent {
+  color: #96619e;
+}
+.hero__frame {
+  position: relative;
+  aspect-ratio: 3/2;
+  margin-left: -16px;
+  margin-right: -16px;
+  overflow: hidden;
+  background: var(--bg-rose);
+}
+@media (max-width: 820px) {
+  .hero__frame {
+    aspect-ratio: auto;
+    min-height: 440px;
+  }
+}
+.hero__frame::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(115deg, color-mix(in srgb, #ddd6da 38%, transparent) 0%, color-mix(in srgb, var(--rose-pale) 30%, transparent) 58%, transparent 88%), linear-gradient(100deg, color-mix(in srgb, var(--bg) 84%, transparent) 0%, color-mix(in srgb, var(--bg) 68%, transparent) 44%, color-mix(in srgb, var(--bg) 24%, transparent) 76%, color-mix(in srgb, var(--bg) 8%, transparent) 100%);
+  pointer-events: none;
+}
+.hero__img {
+  position: absolute;
+  inset: 0;
+}
+.hero__img img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.hero__title {
+  font-size: clamp(30px, 4.6vw, 46px);
+  margin-block: 10px 50px;
+}
+.hero__text {
+  position: absolute;
+  display: flex;
+  max-width: 640px;
+  margin-inline: 10px;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  inset: 0;
+  z-index: 2;
+}
+.hero__lead {
+  text-wrap: balance;
+  line-height: 1.75;
+  margin-block: 0 36px;
+}
+@media (max-width: 820px) {
+  .hero__frame::before {
+    background: linear-gradient(115deg, color-mix(in srgb, #ddd6da 38%, transparent) 0%, color-mix(in srgb, var(--rose-pale) 30%, transparent) 58%, transparent 88%), linear-gradient(180deg, color-mix(in srgb, var(--bg) 84%, transparent) 0%, color-mix(in srgb, var(--bg) 78%, transparent) 55%, color-mix(in srgb, var(--bg) 72%, transparent) 100%);
+  }
+  .hero__text {
+    max-width: none;
+    padding: clamp(10px, 2.6vw, 26px) clamp(14px, 3.6vw, 34px);
+  }
+  .hero__title {
+    font-size: clamp(20px, 5.6vw, 34px);
+    line-height: 1.42;
+    margin: 6px 0 8px;
+  }
+  .hero__lead {
+    font-size: clamp(13px, 3.3vw, 15px);
+    line-height: 1.58;
+    margin-bottom: 12px;
+  }
+}
+
+.catch-band {
+  position: relative;
+  margin-inline: -1rem;
+  margin-bottom: 100px;
+  background: var(--bg);
+}
+
+.catch-band {
+  background: #f3edf8; /* 余白より一段淡いラベンダー */
+  padding: 56px 24px; /* 上下は広めに */
+  text-align: center;
+}
+
+.catch-text {
+  position: relative;
+  margin: 0;
+  margin-top: -50px;
+  font-weight: 600;
+  font-family: "Shippori Mincho", "Hiragino Mincho ProN", serif;
+  color: #7a5a8c;
+  text-align: center;
+  line-height: 2;
+  color: var(--rose-deep);
+  z-index: 1;
+}
+
+@media (max-width: 820px) {
+  .catch-band {
+    padding: 42px 0;
+  }
+  .catch-band::before {
+    height: 400px;
+    transform: translateY(-62%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 30%, #000 68%);
+    mask-image: linear-gradient(to bottom, transparent 30%, #000 68%);
+  }
+  .catch-band::after {
+    height: 350px;
+    transform: translateY(-60%);
+    -webkit-mask-image: linear-gradient(to bottom, transparent 30%, #000 68%);
+    mask-image: linear-gradient(to bottom, transparent 30%, #000 68%);
+  }
+}
+.worries__cards {
+  max-width: 600px;
+  margin-inline: auto;
+  padding-bottom: 48px;
+}
+.worries__card {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  margin-block: 1rem;
+}
+.worries__card-media {
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+.worries__card-media::before {
+  position: absolute;
+  content: "";
+  display: block;
+  width: 45%;
+  height: auto;
+  aspect-ratio: 1;
+  background: #efe9f8;
+  border-radius: 18px;
+  top: 50%;
+  right: 50%;
+  transform: translateY(-50%);
+}
+.worries__card-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4/3;
+  -o-object-fit: contain;
+     object-fit: contain;
+}
+.worries__card-text {
+  font-weight: 600;
+  text-align: left;
+  padding-left: 0.5rem;
+}
+@media (max-width: 640px) {
+  .worries__card-text {
+    padding-left: 0.25rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .worries__card {
+    grid-template-columns: 110px 1fr;
+    padding: 0.75rem 1rem;
+  }
+  .worries__card-media::before {
+    left: 2px;
+  }
+  .worries__card-image {
+    height: 100px;
+  }
+}
+.approach {
+  max-width: 1080px;
+  margin-inline: auto;
+}
+.approach .section____head {
+  margin-bottom: 48px;
+}
+.approach .section__title {
+  margin-bottom: 0;
+}
+.approach__head {
+  position: relative;
+  padding-left: 1rem;
+  line-height: 1.75;
+  align-items: baseline;
+  justify-content: space-between;
+}
+.approach__head h3 {
+  letter-spacing: 2.8px;
+  padding-bottom: 0.3rem;
+}
+.approach__head .section__lead {
+  text-align: left;
+  margin-bottom: 1rem;
+}
+.approach__head::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 100%;
+  background: #7d6876;
+  border-radius: 2px;
+}
+.approach__duration {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  padding-block: 0.2rem;
+  border-top: 1px solid #f0dce9;
+  border-bottom: 1px solid #f0dce9;
+}
+.approach__cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+.approach__card {
+  padding: 1rem;
+  background: #fcf5f9;
+  border-radius: 28px;
+  margin-bottom: 1rem;
+}
+.approach__card figure {
+  display: block;
+  margin-bottom: 1rem;
+}
+.approach__card figure img {
+  width: 100%;
+  margin-bottom: 0.5rem;
+  border-radius: 28px;
+}
+.approach__card figure image-before, .approach__card figure image-after {
+  width: 50%;
+}
+.approach__voice {
+  font-size: 14px;
+  padding: 0.5rem;
+}
+.approach__more {
+  text-align: center;
+  margin-top: 24px;
+}
+.approach__more summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 6px 4px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid #8468b3;
+  border-radius: 0;
+  color: #8468b3;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  list-style: none;
+}
+.approach__more summary::-webkit-details-marker {
+  display: none;
+}
+.approach__more summary::after {
+  content: "∨";
+  font-size: 12px;
+  transition: transform 0.2s ease;
+}
+.approach__more[open] > summary::after {
+  transform: rotate(180deg);
+}
+.approach__more > *:not(summary) {
+  text-align: left;
+  margin-top: 24px;
+}
+
+.personal__info {
+  display: grid;
+  grid-template-columns: 40% 60%;
+  gap: 1rem;
+  width: 100%;
+  padding-bottom: 48px;
+}
+.personal .section__title {
+  text-align: left;
+  line-height: 1.5;
+}
+.personal .section__lead {
+  text-align: left;
+}
+.personal__img {
+  width: 100%;
+}
+.personal__img img {
+  border-radius: 18px;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center;
+     object-position: center;
+}
+.personal__value {
+  width: 100%;
+  padding: 1rem;
+  margin-bottom: 24px;
+  background: #fcf5f9;
+  border-radius: 28px;
+}
+.personal__value-head {
+  display: flex;
+  justify-content: space-between;
+  padding-block: 3rem;
+}
+@media (max-width: 640px) {
+  .personal__value-head {
+    display: block;
+    line-height: 1.75;
+  }
+}
+.personal__value-title {
+  font-weight: 500;
+}
+.personal__value-list {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1rem;
+  padding-bottom: 1rem;
+}
+@media (max-width: 640px) {
+  .personal__value-list {
+    display: block;
+    padding-bottom: 0.5rem;
+  }
+}
+.personal__value-list li {
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #f0dce9;
+  border-radius: 28px;
+  background: #fcf5f9;
+}
+.personal__value-name {
+  line-height: 1.75;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid #f0dce9;
+  font-weight: 500;
+  color: #7d6876;
+}
+.personal__value-text {
+  padding-top: 0.5rem;
+  font-size: 14px;
+}
+
+.instructor {
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 40px;
+}
+.instructor__text.section__lead {
+  text-align: left;
+}
+.instructor__photo {
+  position: relative;
+  aspect-ratio: 4/3;
+  -o-object-position: center 50%;
+     object-position: center 50%;
+  margin-bottom: 0;
+}
+.instructor__photo img {
+  border-radius: 18px;
+}
+.instructor__photo ::before {
+  content: "";
+  position: absolute;
+}
+.instructor__copy {
+  display: inline-block;
+  line-height: 1.5;
+}
+.insta {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  background-color: #fcf5f9;
+  padding: 1rem;
+  border-radius: 12px;
+  margin-bottom: 160px;
+}
+
+.insta__logo {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.insta__logo svg {
+  display: block;
+  width: 30px;
+  height: 30px;
+  fill: var(--rose-deep);
+}
+.insta__logo p {
+  line-height: 1.4;
+}
+
+.insta__cards {
+  width: 100%;
+}
+.insta__cards ul {
+  width: 60% x;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+.insta__cards li {
+  max-width: 100%;
+  gap: 30px;
+}
+
+.trial {
+  width: 100%;
+  padding-inline: 1rem;
+  margin-inline: auto;
+}
+.trial .section__head {
+  margin-bottom: 2rem;
+}
+.trial .section__title {
+  line-height: 2;
+  margin-bottom: 0;
+}
+.trial__flow {
+  width: 100%;
+}
+.trial__flow-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  counter-reset: step;
+}
+.trial__flow-card::before {
+  content: "";
+  position: absolute;
+  top: 17px;
+  left: 11%;
+  right: 11%;
+  height: 1px;
+  background: #f0dce9;
+}
+.trial__flow-card li {
+  counter-increment: step;
+}
+.trial__flow-card li::before {
+  content: "0" counter(step);
+  position: relative;
+  display: flex;
+  width: 34px;
+  height: 34px;
+  margin-block: 0px 18px;
+  margin-inline: auto;
+  border-radius: 50%;
+  border: 1.5px solid #c9acc6;
+  color: #6b4768;
+  background: #fefcfb;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+}
+.trial__flow-card li img {
+  width: 100%;
+  aspect-ratio: 4/3;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+.trial__flow-card li img::before {
+  content: "";
+}
+.trial__card-title, .trial__card-text {
+  padding: 0.5rem;
+}
+.trial__card-title {
+  font-family: "Shippori Mincho", "Hiragino Mincho ProN", serif;
+  font-size: clamp(14px, 2.2vw, 18px);
+  font-weight: 500;
+  padding-block: 1rem;
+}
+.trial__card-text {
+  border-top: 1px solid #f0dce9;
+  line-height: 1.75;
+}
+
+.faq {
+  width: 820px;
+  margin-inline: auto;
+}
+.faq .section__head {
+  margin-bottom: 48px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid #f0dce9;
+}
+.faq__q {
+  position: relative;
+  padding: 1rem;
+  line-height: 1.75;
+  border-bottom: 1px solid #f0dce9;
+}
+.faq__q ::after {
+  position: absolute;
+  content: "∨";
+  font-size: 0.8rem;
+  transition: transform 0.2s ease;
+  right: 1rem;
+}
+.faq__a {
+  padding: 2rem;
+}
+
+.maternity {
+  width: 820px;
+  margin-inline: auto;
+}
+.maternity svg {
+  display: block;
+  width: 30px;
+  height: 30px;
+  fill: #d6a6cb;
+}
+
+footer {
+  max-width: 1080px;
+  text-align: center;
+}
+
+.menu__nav {
+  width: 100%;
+  min-width: min(300px, 100%);
+  max-width: 500px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  box-shadow: 0 24px 60px rgba(90, 50, 110, 0.22);
+  padding: 28px 28px 30px;
+}
+
+.nav__title {
+  font-family: var(--font-head);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.3;
+  margin: 0 0 8px;
+}
+
+.nav__panel ul {
+  display: flex;
+  flex-direction: column;
+  margin-top: 12px;
+}
+.nav__panel li a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  text-decoration: none;
+  color: var(--ink);
+  font-weight: 500;
+  font-size: 17px;
+  line-height: 1.5;
+  padding: 13px 6px;
+  border-bottom: 1px solid var(--line);
+}
+.nav__panel li a::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-top: 1px solid var(--rose);
+  border-right: 1px solid var(--rose);
+  transform: rotate(45deg);
+  flex: none;
+}
+.nav__panel li a:hover, .nav__panel li a:focus-visible {
+  color: var(--rose-deep);
+}
+.nav__panel li a:focus-visible {
+  outline: 2px solid var(--lav-deep);
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+.nav__panel li:last-child a {
+  border-bottom: none;
+}
+
+.trial__info {
+  margin-top: 22px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 18px;
+}
+.trial__info p {
+  margin: 0 0 4px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  line-height: 1.7;
+}
+.trial__info strong {
+  display: block;
+  font-family: var(--font-head);
+  font-size: 17px;
+  color: var(--rose-deep);
+  margin-bottom: 12px;
+}
+.trial__info a {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 14px 20px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--pink), var(--lav));
+}
+
+@media (max-width: 560px) {
+  .menu__nav {
+    border-radius: 24px;
+    padding: 24px 20px 26px;
+  }
+  .nav__panel li a {
+    font-size: 16px;
+    padding: 12px 4px;
+  }
+}
+.menu__pilates {
+  width: 100%;
+  max-width: 920px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  box-shadow: 0 24px 60px rgba(90, 50, 110, 0.22);
+  padding: 30px 34px 34px;
+}
+
+.pilates__main {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 32px;
+  align-items: top;
+}
+
+.pilates__text p {
+  color: var(--ink-soft);
+  margin-bottom: 1rem;
+}
+.pilates__text strong {
+  color: var(--rose-deep);
+}
+
+.pilates__image {
+  margin: 0;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  padding: 18px 18px 14px;
+}
+.pilates__image img {
+  width: 100%;
+  aspect-ratio: 10/9;
+  -o-object-fit: cover;
+     object-fit: cover;
+  border-radius: 18px;
+}
+.pilates__image figcaption {
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  line-height: 1.7;
+  margin-top: 12px;
+}
+
+@media (max-width: 820px) {
+  .pilates__main {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
+@media (max-width: 560px) {
+  .menu__pilates {
+    border-radius: 24px;
+    padding: 24px 20px 26px;
+  }
+}/*# sourceMappingURL=style.css.map */

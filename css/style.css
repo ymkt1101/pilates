@@ -397,7 +397,7 @@ th {
 
 body {
   margin-inline: 1rem;
-  background: #fefcfb;
+  background: #e9e2f7;
   color: #443642;
   font-family: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", sans-serif;
 }
@@ -441,7 +441,9 @@ summary::-webkit-details-marker {
 
 .wrap {
   max-width: 1080px;
+  padding: 1rem;
   margin-inline: auto;
+  background: #fefcfb;
 }
 
 .phrase {
@@ -504,9 +506,10 @@ header {
   width: 1080px;
   display: flex;
   margin-inline: auto;
-  padding-block: 2rem;
+  padding: 2rem;
   align-items: center;
   justify-content: space-between;
+  background: #fefcfb;
 }
 @media (max-width: 800px) {
   .header {
@@ -567,6 +570,7 @@ header {
   max-width: 1080px;
   margin-inline: auto;
   padding: 0;
+  margin-bottom: 0;
 }
 .hero__title {
   line-height: 1.4;
@@ -653,43 +657,19 @@ header {
   background: var(--bg);
 }
 
-.catch-band::before,
-.catch-band::after {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: -50%;
-  width: 100%;
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: 100% 100%;
-  pointer-events: none;
-}
-
-.catch-band::before {
-  height: 780px;
-  transform: translateY(-50%);
-  background-image: url("../image/ribbon-before.svg");
-  opacity: 0.32;
-  -webkit-mask-image: linear-gradient(to bottom, transparent 20%, #000 56%);
-  mask-image: linear-gradient(to bottom, transparent 20%, #000 56%);
-}
-
-.catch-band::after {
-  height: 700px;
-  transform: translateY(-50%);
-  background-image: url("../image/ribbon-after.svg");
-  opacity: 0.18;
-  -webkit-mask-image: linear-gradient(to bottom, transparent 20%, #000 56%);
-  mask-image: linear-gradient(to bottom, transparent 20%, #000 56%);
+.catch-band {
+  background: #f3edf8; /* 余白より一段淡いラベンダー */
+  padding: 56px 24px; /* 上下は広めに */
+  text-align: center;
 }
 
 .catch-text {
   position: relative;
-  margin-inline: auto;
+  margin: 0;
   margin-top: -50px;
   font-weight: 600;
   font-family: "Shippori Mincho", "Hiragino Mincho ProN", serif;
+  color: #7a5a8c;
   text-align: center;
   line-height: 2;
   color: var(--rose-deep);
@@ -957,6 +937,7 @@ header {
 }
 
 .instructor {
+  margin-inline: auto;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 40px;
@@ -1021,12 +1002,17 @@ header {
   gap: 30px;
 }
 
+.trial {
+  width: 100%;
+  padding-inline: 1rem;
+  margin-inline: auto;
+}
+.trial .section__head {
+  margin-bottom: 2rem;
+}
 .trial .section__title {
   line-height: 2;
   margin-bottom: 0;
-}
-.trial .section__lead {
-  line-height: 1.75;
 }
 .trial__flow {
   width: 100%;
@@ -1041,7 +1027,7 @@ header {
 .trial__flow-card::before {
   content: "";
   position: absolute;
-  top: 0;
+  top: 17px;
   left: 11%;
   right: 11%;
   height: 1px;
@@ -1056,7 +1042,7 @@ header {
   display: flex;
   width: 34px;
   height: 34px;
-  margin-block: -17px 18px;
+  margin-block: 0px 18px;
   margin-inline: auto;
   border-radius: 50%;
   border: 1.5px solid #c9acc6;
@@ -1087,13 +1073,42 @@ header {
   font-size: clamp(14px, 2.2vw, 18px);
   font-weight: 500;
   padding-block: 1rem;
-  letter-spacing: 0.1rem;
 }
 .trial__card-text {
   border-top: 1px solid #f0dce9;
   line-height: 1.75;
 }
 
+.faq {
+  width: 820px;
+  margin-inline: auto;
+}
+.faq .section__head {
+  margin-bottom: 48px;
+  padding-bottom: 48px;
+  border-bottom: 1px solid #f0dce9;
+}
+.faq__q {
+  position: relative;
+  padding: 1rem;
+  line-height: 1.75;
+  border-bottom: 1px solid #f0dce9;
+}
+.faq__q ::after {
+  position: absolute;
+  content: "∨";
+  font-size: 0.8rem;
+  transition: transform 0.2s ease;
+  right: 1rem;
+}
+.faq__a {
+  padding: 2rem;
+}
+
+.maternity {
+  width: 820px;
+  margin-inline: auto;
+}
 .maternity svg {
   display: block;
   width: 30px;

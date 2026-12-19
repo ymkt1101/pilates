@@ -1,0 +1,79 @@
+// _worries.scss — TODO: ver3.5 のカンプを見ながらここに書く。
+// ブロック名はカンプの既存クラスを引き継ぐ。JSで触る場所は data- 属性で分ける。
+@use "../common" as *;
+@use "../base";
+
+.worries {
+    &__cards {
+        max-width: 600px;
+        margin-inline: auto;
+        padding-bottom: $block-gap-pc;
+    }
+
+    &__card {
+        display: grid;
+        grid-template-columns: 150px 1fr;
+        border: 1px solid var(--line);
+        border-radius: $radius-card;
+        align-items: center;
+        padding: 1rem 1.5rem;
+        margin-block: 1rem;
+
+        &-media {
+            position: relative;
+            display: grid;
+            place-items: center;
+
+            &::before {
+                position: absolute;
+                content: "";
+                display: block;
+                width: 45%;
+                height: auto;
+                aspect-ratio: 1;
+                background: $bg-lav;
+                border-radius: $radius-photo;
+                top: 50%;
+                right: 50%;
+                transform: translateY(-50%);
+            }
+        }
+
+        &-image {
+            position: relative; // 座布団より前に出す
+            width: 100%;
+            aspect-ratio: 4 / 3;
+            object-fit: contain;
+        }
+
+        &-text {
+            font-weight: 600;
+            text-align: left;
+            padding-left: 0.5rem;
+
+            @media (max-width: $bp-sp-func) {
+                padding-left: 0.25rem;
+            }
+        }
+    }
+}
+
+// SP
+@media (max-width: $bp-sp-func) {
+    .worries__ {
+        &card {
+            grid-template-columns: 110px 1fr;
+            padding: 0.75rem 1rem;
+
+            &-media {
+                &::before {
+                    left: 2px;
+                }
+            }
+
+            &-image {
+                height: 100px;
+            }
+        }
+    }
+}

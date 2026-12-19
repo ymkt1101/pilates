@@ -2,16 +2,15 @@
 @use "../base";
 
 .trial {
+    width: 100%;
+    padding-inline: 1rem;
+    margin-inline: auto;
     & .section__head {
         margin-bottom: 2rem;
     }
     & .section__title {
         line-height: 2;
         margin-bottom: 0;
-    }
-
-    & .section__lead {
-        margin-bottom:;
     }
 
     &__flow {
@@ -41,7 +40,7 @@
                     display: flex;
                     width: 34px;
                     height: 34px;
-                    margin-block: -17px 18px;
+                    margin-block: 0px 18px;
                     margin-inline: auto;
                     border-radius: 50%;
                     border: 1.5px solid #c9acc6;
@@ -79,7 +78,6 @@
             font-size: clamp(14px, 2.2vw, 18px);
             font-weight: 500;
             padding-block: 1rem;
-            letter-spacing: 0.1rem;
         }
 
         &-text {

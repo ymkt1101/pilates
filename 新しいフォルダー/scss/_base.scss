@@ -1,0 +1,103 @@
+@use "../scss/common" as *;
+
+body {
+    margin-inline: 1rem;
+    background: $lav-soft;
+    color: $ink;
+    font-family: $font-body;
+}
+
+h1 {
+    font-size: clamp(12px, 2.2vw, 14px);
+    font-weight: 500;
+    margin-bottom: 12px;
+    color: $ink-soft;
+    letter-spacing: 1.5px;
+    line-height: 1.7;
+}
+
+h2 {
+    font-family: $font-heading;
+    font-size: clamp(24px, 3vw, 32px);
+}
+
+h3 {
+    font-size: clamp(18px, 2.2vw, 22px);
+}
+
+p,
+figcaption {
+    font-size: 16px;
+    line-height: 1.75;
+    color: $ink-soft;
+}
+figcaption {
+    font-size: 12px;
+}
+
+summary {
+    list-style: none;
+}
+summary::-webkit-details-marker {
+    display: none;
+}
+
+.wrap {
+    max-width: $wrap;
+    padding: 1rem;
+    margin-inline: auto;
+    background: $bg;
+}
+
+.phrase {
+    display: inline-block;
+}
+
+section {
+    margin-bottom: $section-pad-pc;
+}
+
+img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.accent {
+    font-weight: 600;
+    color: $rose-deep;
+}
+
+.btn__cta {
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+
+    &::after {
+        content: "→";
+    }
+}
+
+.section__head {
+    margin-bottom: 2rem;
+    text-wrap: balance;
+}
+
+.section__title {
+    text-align: center;
+    line-height: 2;
+    margin-bottom: 1rem;
+}
+
+.section__lead {
+    font-size: 16px;
+    text-align: center;
+}
+
+.note {
+    font-size: 0.8rem;
+    line-height: 1.75;
+
+    &::before {
+        content: "※";
+    }
+}

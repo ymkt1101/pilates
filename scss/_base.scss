@@ -2,7 +2,7 @@
 
 body {
     margin-inline: 1rem;
-    background: $bg;
+    background: $lav-soft;
     color: $ink;
     font-family: $font-body;
 }
@@ -44,7 +44,9 @@ summary::-webkit-details-marker {
 
 .wrap {
     max-width: $wrap;
+    padding: 1rem;
     margin-inline: auto;
+    background: $bg;
 }
 
 .phrase {

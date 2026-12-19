@@ -1,0 +1,88 @@
+@use "../common" as *;
+@use "../base";
+
+.trial {
+    width: 100%;
+    padding-inline: 1rem;
+    margin-inline: auto;
+    & .section__head {
+        margin-bottom: 2rem;
+    }
+    & .section__title {
+        line-height: 2;
+        margin-bottom: 0;
+    }
+
+    &__flow {
+        width: 100%;
+        &-card {
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 2rem;
+            counter-reset: step;
+
+            &::before {
+                content: "";
+                position: absolute;
+                top: 17px;
+                left: 11%;
+                right: 11%;
+                height: 1px;
+                background: $line;
+            }
+
+            & li {
+                counter-increment: step;
+                &::before {
+                    content: "0" counter(step);
+                    position: relative;
+                    display: flex;
+                    width: 34px;
+                    height: 34px;
+                    margin-block: 0px 18px;
+                    margin-inline: auto;
+                    border-radius: 50%;
+                    border: 1.5px solid #c9acc6;
+                    color: #6b4768;
+                    background: $bg;
+                    font-size: 0.8rem;
+                    font-weight: 600;
+                    letter-spacing: 0.04em;
+                    align-items: center;
+                    justify-content: center;
+                    z-index: 1;
+                }
+
+                & img {
+                    width: 100%;
+                    aspect-ratio: 4 / 3;
+                    object-fit: cover;
+                    border-radius: var(--radius) var(--radius) 0 0;
+
+                    &::before {
+                        content: "";
+                    }
+                }
+            }
+        }
+    }
+
+    &__card {
+        &-title,
+        &-text {
+            padding: 0.5rem;
+        }
+        &-title {
+            font-family: $font-heading;
+            font-size: clamp(14px, 2.2vw, 18px);
+            font-weight: 500;
+            padding-block: 1rem;
+        }
+
+        &-text {
+            border-top: 1px solid $line;
+            line-height: 1.75;
+        }
+    }
+}
