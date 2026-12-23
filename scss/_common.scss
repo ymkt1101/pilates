@@ -1,5 +1,18 @@
 // _common.scss — デザイントークン（ver3.5 実測）
 
+// フォントサイズ基準
+$fs-hero: clamp(28px, 4.3vw, 46px);
+$fs-h1: clamp(12px, 1.3vw, 14px);
+$fs-h2: clamp(24px, 3vw, 32px);
+$fs-h3: clamp(18px, 2vw, 22px);
+$fs-h4: clamp(18px, 1.9vw, 20px);
+$fs-catch: clamp(18px, 2.4vw, 26px);
+$fs-lead: 17px;
+$fs-body: 16px;
+$fs-small: 14px;
+$fs-note: 13px;
+$fs-caption: 12px;
+
 // ---------- カラー（ライトモード） ----------
 $bg: #fefcfb; // 地色
 $bg-soft: #fdf3f7; // 中央カラムの外側（1000px以上）

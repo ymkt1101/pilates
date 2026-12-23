@@ -5,7 +5,7 @@ header {
     text-align: center;
 }
 .header {
-    width: $wrap;
+    max-width: $wrap;
     display: flex;
     margin-inline: auto;
     padding: 2rem;
@@ -69,8 +69,7 @@ header {
     }
 }
 
-// 後で消す
-.menu__nav,
-.menu__pilates {
+.menu-overlay[hidden],
+.pilates-overlay[hidden] {
     display: none;
 }

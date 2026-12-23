@@ -22,6 +22,15 @@
             gap: 2rem;
             counter-reset: step;
 
+            @media (max-width: $bp-main) {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+
+                &::before {
+                    display: none;
+                }
+            }
+
             &::before {
                 content: "";
                 position: absolute;
@@ -69,20 +78,54 @@
     }
 
     &__card {
-        &-title,
-        &-text {
-            padding: 0.5rem;
-        }
         &-title {
-            font-family: $font-heading;
-            font-size: clamp(14px, 2.2vw, 18px);
-            font-weight: 500;
+            font-size: clamp(18px, 1.9vw, 20px);
+            letter-spacing: 0;
             padding-block: 1rem;
+            padding-inline: 0.5rem;
+            font-family: $font-heading;
         }
 
         &-text {
+            padding-inline: 0.1rem;
             border-top: 1px solid $line;
             line-height: 1.75;
         }
+    }
+
+    &__price {
+        max-width: $content-pc;
+        margin-inline: auto;
+        margin-top: 48px;
+        padding-block: 28px;
+        border-top: 1px solid $line;
+        border-bottom: 1px solid $line;
+
+        @media (max-width: $bp-main) {
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+        &-title {
+            color: $ink;
+        }
+
+        &-amount {
+            font-family: $font-heading;
+            color: $rose-deep;
+            font-size: clamp(36px, 5vw, 44px);
+            font-weight: 600;
+        }
+
+        &-tax {
+            font-size: $fs-note;
+            color: $ink-soft;
+        }
+    }
+
+    &__price-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 24px;
     }
 }

@@ -6,15 +6,27 @@
 .personal {
     &__info {
         display: grid;
-        grid-template-columns: 40% 60%;
-        gap: 1rem;
-        width: 100%;
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: 2.75rem;
+        align-items: start;
+        max-width: 960px;
+        margin-inline: auto;
         padding-bottom: $block-gap-pc;
+
+        @media (max-width: $bp-main) {
+            grid-template-columns: 1fr;
+            gap: 1.75rem;
+        }
     }
 
     .section__title {
         text-align: left;
         line-height: 1.5;
+        margin-bottom: 0.75rem;
+
+        .phrase {
+            display: block;
+        }
     }
 
     .section__lead {
@@ -25,9 +37,14 @@
         width: 100%;
 
         & img {
+            aspect-ratio: 4 / 4.5;
             border-radius: $radius-photo;
             object-fit: cover;
             object-position: center;
+
+            @media (max-width: $bp-main) {
+                aspect-ratio: 4 / 3.2;
+            }
         }
     }
 
@@ -78,7 +95,7 @@
             padding-bottom: 0.5rem;
             border-bottom: 1px solid $line;
             font-weight: 500;
-            color: $ink-soft;
+            color: $ink;
         }
 
         &-text {

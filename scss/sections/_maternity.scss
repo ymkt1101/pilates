@@ -4,12 +4,148 @@
 @use "../base";
 
 .maternity {
-    width: $bp-main;
+    width: min($content-pc, calc(100% - 32px));
     margin-inline: auto;
-    & svg {
+    padding-bottom: 40px;
+    border-block: 1px solid $line;
+
+    &__inner {
+        display: grid;
+        grid-template-columns: minmax(0, 3fr) minmax(0, 7fr);
+        gap: 2rem;
+        align-items: center;
+        padding-top: 40px;
+        margin-bottom: 24px;
+
+        @media (max-width: $bp-main) {
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            padding-top: 32px;
+        }
+    }
+
+    &__media {
+        margin-inline: auto;
+    }
+
+    &__silhouette {
         display: block;
-        width: 30px;
-        height: 30px;
+        height: 230px;
+        width: auto;
         fill: #d6a6cb;
+
+        @media (max-width: $bp-main) {
+            height: 180px;
+        }
+    }
+
+    &__body {
+        min-width: 0;
+    }
+
+    .section__title,
+    .section__lead,
+    .note {
+        text-align: left;
+    }
+
+    .section__lead {
+        margin-top: 1rem;
+    }
+
+    .btn--maternity {
+        position: relative;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 1.5rem;
+        padding: 0.9rem 3.2rem 0.9rem 2.4rem;
+        color: $rose-deep;
+        font-size: $fs-body;
+        font-weight: 600;
+        letter-spacing: 0.05em;
+        text-decoration: none;
+
+        &::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            padding: 2px;
+            border-radius: 999px;
+            background-image:
+                linear-gradient(
+                    to left,
+                    $rose-deep 0% 66.66%,
+                    $rose-pale 66.66% 100%
+                ),
+                linear-gradient(
+                    to right,
+                    $rose-deep 0% 33.34%,
+                    $rose-pale 33.34% 100%
+                );
+            background-size:
+                300% 50%,
+                300% 50%;
+            background-position:
+                0% 100%,
+                100% 0%;
+            background-repeat: no-repeat;
+            -webkit-mask-image:
+                conic-gradient(
+                    from 0deg at calc(100% - 2.4rem) 50%,
+                    transparent 0 90deg,
+                    #fff 90deg 360deg
+                ),
+                linear-gradient(#fff 0 0), linear-gradient(#fff 0 0);
+            -webkit-mask-clip: border-box, content-box, border-box;
+            -webkit-mask-composite: source-in, xor;
+            mask-image:
+                conic-gradient(
+                    from 0deg at calc(100% - 2.4rem) 50%,
+                    transparent 0 90deg,
+                    #fff 90deg 360deg
+                ),
+                linear-gradient(#fff 0 0), linear-gradient(#fff 0 0);
+            mask-clip: border-box, content-box, border-box;
+            mask-composite: intersect, exclude;
+            pointer-events: none;
+            transition: background-position 0.75s ease-in-out;
+        }
+
+        &::after {
+            content: "";
+            box-sizing: border-box;
+            position: absolute;
+            top: 1px;
+            right: 2.45rem;
+            width: 0.48rem;
+            height: 0.48rem;
+            border-top: 2px solid $rose-pale;
+            border-right: 2px solid $rose-pale;
+            transform: translateY(-50%) rotate(45deg);
+            pointer-events: none;
+            transition: border-color 0.15s ease 0s; // 外れた時はすぐ戻る
+        }
+
+        &:hover,
+        &:focus-visible {
+            &::before {
+                background-position:
+                    100% 100%,
+                    0% 0%;
+            }
+
+            &::after {
+                border-color: $rose-deep;
+                transition: border-color 0.15s ease 0.68s; // 乗せた時だけ線が来るまで待つ
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            &::before,
+            &::after {
+                transition: none;
+            }
+        }
     }
 }
