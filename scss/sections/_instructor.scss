@@ -4,14 +4,31 @@
 @use "../base";
 
 .instructor-wrap {
-    border-block: 1px solid $rose-pale;
+    margin-inline: auto;
     padding-block: clamp(32px, 4vw, 48px);
     margin-bottom: $block-gap-pc;
+    padding-inline: 1rem;
+
+    @media (max-width: $bp-main) {
+        margin-bottom: $block-gap-sp;
+        padding-inline: 0;
+    }
+
+    .section__title {
+        width: 500px;
+        text-align: left;
+        line-height: 1.6;
+        margin-bottom: 1rem;
+
+        @media (max-width: $bp-main) {
+            width: 100%;
+        }
+    }
 }
 
 .instructor {
     display: grid;
-    grid-template-columns: 0.85fr 1.15fr;
+    grid-template-columns: repeat(2, 1fr);
     gap: 24px 40px;
     align-items: start;
     margin-bottom: 0;
@@ -59,7 +76,7 @@
         margin-bottom: 0.75rem;
     }
 
-    .section__lead {
+    &__lead {
         text-align: left;
         margin-bottom: 1.5rem;
     }
@@ -71,7 +88,7 @@
 
     &__list {
         padding-left: 18px;
-        border-left: 1px solid $rose-pale;
+        border-left: 2px solid $rose-pale;
 
         li {
             line-height: 1.7;
@@ -82,13 +99,13 @@
 
 .insta {
     max-width: $content-pc;
-    margin-inline: auto;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    background-color: $card;
+    margin-inline: auto;
     padding: 1rem;
     border-radius: $radius-tile;
     margin-bottom: $section-pad-pc;
+    background-color: $card;
 
     @media (max-width: $bp-main) {
         grid-template-columns: 1fr;

@@ -2,6 +2,9 @@
 <html lang="ja">
     <head>
         <meta charset="UTF-8" />
+        <!-- 確認サイト用START -->
+        <meta name="robots" content="noindex, nofollow" />
+        <!-- 確認サイト用END -->
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>FORMA｜広島市中区大手町のパーソナルピラティススタジオ</title>
 
@@ -90,12 +93,10 @@
                 <button
                     type="button"
                     class="modal__close"
-                    data-modal-close
+                    data-modal-close=""
                     aria-label="メニューを閉じる"
                     aria-haspopup="dialog"
-                >
-                    ×
-                </button>
+                ></button>
                 <div class="section__head">
                     <h2 class="nav__title">メニュー</h2>
                 </div>
@@ -104,7 +105,7 @@
                         <li class="nav__list">
                             <a href="#worries">お悩みへのアプローチ</a>
                         </li>
-                        <li><a href="#approach">パーソナルレッスン</a></li>
+                        <li><a href="#personal">パーソナルレッスン</a></li>
                         <li><a href="#instructor">インストラクター</a></li>
                         <li><a href="#trial">体験レッスンの流れ</a></li>
                         <li><a href="#faq">よくある質問</a></li>
@@ -126,12 +127,11 @@
                 <div class="trial__info">
                     <p>初回体験レッスン（カウンセリング含む）</p>
                     <strong>60分 &yen;5,500(税込)</strong>
-                    <a href="#">体験レッスンのご予約はこちら</a>
+                    <a class="btn__cta" href="#">体験レッスンのご予約</a>
                 </div>
             </div>
         </div>
         <!-- モーダル　ピラティスとは -->
-        <
         <div
             class="pilates-overlay"
             data-modal="pilates"
@@ -139,15 +139,13 @@
             aria-modal="true"
             hidden
         >
-            <button
-                type="button"
-                class="modal__close"
-                data-modal-close
-                aria-label="「ピラティスとは」を閉じる"
-            >
-                ×
-            </button>
             <div id="menu__pilates" class="menu__pilates">
+                <button
+                    type="button"
+                    class="modal__close"
+                    data-modal-close
+                    aria-label="「ピラティスとは」を閉じる"
+                ></button>
                 <div class="section__head">
                     <h2 class="section__title">ピラティスとは</h2>
                     <p class="section__lead">
@@ -183,9 +181,21 @@
                 </div>
             </div>
         </div>
+        <nav class="side-nav" aria-label="サイドメニュー">
+            <ul>
+                <li><a href="#worries">お悩みと姿勢へのアプローチ</a></li>
+                <li><a href="#personal">パーソナルレッスン</a></li>
+                <li><a href="#instructor">インストラクター</a></li>
+                <li><a href="#trial">体験の流れ</a></li>
+                <li><a href="#faq">よくある質問</a></li>
+                <li><a href="#maternity">マタニティ・産後</a></li>
+                <li><a href="#access">アクセス</a></li>
+            </ul>
+        </nav>
+
         <main class="wrap">
             <!-- ヒーローセクション -->
-            <section id="hero" class="hero">
+            <section id="hero" class="hero reveal">
                 <div class="hero__frame">
                     <div class="hero__img">
                         <img
@@ -207,27 +217,28 @@
                         <p class="hero__lead">
                             写真に写った自分の背中に、ふと戸惑ったあなたへ。40〜50代からの姿勢とボディラインに向き合う、個別ピラティス・トレーニングです。今の身体に寄り添いながら、無理なく、でも着実に進めていきます。
                         </p>
-                        <a class="btn__cta" href="#">体験レッスンを予約する</a>
+                        <a class="btn__cta" href="#">体験レッスンのご予約</a>
                     </div>
                     <div class="hero__fade"></div>
                 </div>
             </section>
 
             <!-- キャッチフレーズセクション -->
-            <section id="catch__band" class="catch__band">
+            <section id="catch__band" class="catch__band reveal">
                 <h2 class="catch__text">
-                    好きな服も、写真も。もっと楽しめる自分へ。<br />美しい後ろ姿を目指して、今の身体と向き合う一歩を。
+                    <span class="phrase">好きな服も、写真も。</span>
+                    <span class="phrase">もっと楽しめる自分へ。</span>
                 </h2>
             </section>
 
             <!-- お悩みセクション -->
             <section id="worries" class="worries">
-                <div class="section__head">
+                <div class="section__head reveal">
                     <h2 class="section__title">こんなお悩み、ありませんか？</h2>
                 </div>
 
                 <div class="worries__cards">
-                    <figure class="worries__card">
+                    <figure class="worries__card reveal">
                         <div class="worries__card-media">
                             <img
                                 class="worries__card-image"
@@ -238,7 +249,7 @@
                         <p class="worries__card-text">痩せても、下腹が残る</p>
                     </figure>
 
-                    <figure class="worries__card">
+                    <figure class="worries__card reveal">
                         <div class="worries__card-media">
                             <img
                                 class="worries__card-image"
@@ -251,7 +262,7 @@
                         </p>
                     </figure>
 
-                    <figure class="worries__card">
+                    <figure class="worries__card reveal">
                         <div class="worries__card-media">
                             <img
                                 class="worries__card-image"
@@ -266,29 +277,33 @@
                 </div>
 
                 <section id="approach" class="approach">
-                    <div class="section__head">
+                    <div class="section__head reveal">
                         <h2 class="section__title">
-                            そのお悩みに、姿勢から向き合います
+                            <span class="phrase">そのお悩みに、</span>
+                            <span class="phrase"> 姿勢から向き合います</span>
                         </h2>
                         <p class="section__lead">
                             体重の数字だけではわからない、身体の変化。その後ろ姿、年齢のせいと諦めていませんか？
                         </p>
                     </div>
-                    <div class="approach__head">
+                    <div class="approach__head reveal">
                         <h3>姿勢の変化(ビフォーアフター)</h3>
                         <p class="section__lead">
                             実際にお通いいただいているお客様の姿勢変化です。
                         </p>
                     </div>
                     <div class="approach__cards">
-                        <article class="approach__card">
+                        <!-- article 1括りで1例。ビフォアフ画像は1枚 or 2枚で変える -->
+                        <article class="approach__card reveal">
                             <figure>
+                                <!-- ここから画像1枚 -->
                                 <img
                                     src="./image/posture-example.webp"
                                     alt="1年で姿勢が改善した女性の画像"
                                     class="approach__photo"
                                 />
-                                <!-- ここから2枚の時 -->
+                                <!-- ここまで画像1枚 -->
+                                <!-- ここから画像2枚 -->
                                 <!-- <img
                                     src="./image/posture-example.webp"
                                     alt="レッスン開始時の画像"
@@ -299,7 +314,7 @@
                                     alt="レッスン開始後●年目の画像"
                                     class="approach__photo approach__photo--after"
                                 /> -->
-                                <!-- ここまで2枚の時 -->
+                                <!-- ここまで画像2枚 -->
                                 <figcaption>
                                     初回体験時と1年後の比較写真です。
                                 </figcaption>
@@ -316,7 +331,7 @@
                             </p>
                         </article>
 
-                        <article class="approach__card">
+                        <article class="approach__card reveal">
                             <figure>
                                 <img
                                     src="./image/posture-example.webp"
@@ -349,21 +364,22 @@
                                 客観的に自分の姿勢を見る機会がなかったので、体験の時は衝撃でした！1年通ってみて効果をしっかり感じています。
                             </p>
                         </article>
+                        <p class="note">
+                            撮影条件によって見え方は異なります。変化には個人差があり、同じ結果を保証するものではありません。
+                        </p>
                     </div>
-                    <p class="note">
-                        撮影条件によって見え方は異なります。変化には個人差があり、同じ結果を保証するものではありません。
-                    </p>
                     <details class="approach__more">
                         <summary>他のビフォーアフターを見る</summary>
                     </details>
-                    <div class="approach__head approach__steps-head">
+
+                    <div class="approach__head approach__steps-head reveal">
                         <h3>この変化を、どう作るか</h3>
                         <p class="section__lead">
                             確認した姿勢と動きをもとに、あなたに合う進め方で整えていきます。
                         </p>
                     </div>
                     <div class="approach__steps">
-                        <div class="approach__step">
+                        <div class="approach__step reveal">
                             <img
                                 src="./image/approach-step1-417111828.webp"
                                 alt="パソコンを見ている女性二人"
@@ -378,7 +394,7 @@
                                 <li>気になる部位を共有</li>
                             </ul>
                         </div>
-                        <div class="approach__step">
+                        <div class="approach__step reveal">
                             <img
                                 src="./image/approach-step2-199279037.webp"
                                 alt=""
@@ -395,7 +411,7 @@
                                 <li>運動経験と体調に合わせて強度を調整</li>
                             </ul>
                         </div>
-                        <div class="approach__step">
+                        <div class="approach__step reveal">
                             <img
                                 src="./image/approach-step3-489227800.webp"
                                 alt="自宅でストレッチをする女性"
@@ -415,7 +431,22 @@
             </section>
 
             <section id="personal" class="personal">
-                <div class="personal__info">
+                <div class="personal__info reveal">
+                    <div class="section__head">
+                        <h2 class="section__title">
+                            <span class="phrase">わかってもらえる。</span
+                            ><span class="phrase">だから、続けられる。</span>
+                        </h2>
+                        <p class="section__lead">
+                            <span class="phrase"
+                                >「身体のことをよくわかってくれる」</span
+                            >
+                            <span class="phrase">「褒めて伸ばしてくれる」</span>
+                            <span class="phrase"
+                                >そんな関わり方を大切にしています。</span
+                            >
+                        </p>
+                    </div>
                     <div class="personal__img">
                         <img
                             src="./image/personal-224012926.webp"
@@ -423,31 +454,15 @@
                         />
                     </div>
                     <div class="personal__text">
-                        <div class="section__head">
-                            <h2 class="section__title">
-                                <span class="phrase">わかってもらえる。</span
-                                ><span class="phrase"
-                                    >だから、続けられる。</span
-                                >
-                            </h2>
-                            <p class="section__lead">
-                                <span class="phrase"
-                                    >「身体のことをよくわかってくれる」「褒めて伸ばしてくれる」</span
-                                >
-                                <span class="phrase"
-                                    >そんな関わり方を大切にしています。</span
-                                >
-                            </p>
-                        </div>
                         <p class="personal__intro">
-                            個別レッスンなので、周りを気にせず自分のペースで進められます。
+                            FORMAの個別レッスンでは、周りを気にせず自分のペースで進められます。
                             運動が苦手でも、身体が固くても大丈夫。「できないこと」ではなく「できる形」をゆっくり増やしていきましょう。
                             動きの理由もわかりやすくお伝えし、日常の中でも意識が変わるようお手伝いします。
                         </p>
                     </div>
                 </div>
                 <div class="personal__value">
-                    <div class="personal__value-head">
+                    <div class="personal__value-head reveal">
                         <h3 class="personal__value-title">
                             レッスンで大切にすること
                         </h3>
@@ -456,31 +471,31 @@
                         </p>
                     </div>
                     <ul class="personal__value-list">
-                        <li class="personal__value-item">
+                        <li class="personal__value-item reveal">
                             <p class="personal__value-name">姿勢</p>
                             <p class="personal__value-text">
                                 身体の深いところで働く筋肉を使い、内側から安定させる土台づくり
                             </p>
                         </li>
-                        <li class="personal__value-item">
+                        <li class="personal__value-item reveal">
                             <p class="personal__value-name">肩・腰の負担感</p>
                             <p class="personal__value-text">
                                 力の偏りを見直し、負担を分散させる動き
                             </p>
                         </li>
-                        <li class="personal__value-item">
+                        <li class="personal__value-item reveal">
                             <p class="personal__value-name">引き締め</p>
                             <p class="personal__value-text">
                                 使いにくい筋肉まで丁寧に使い、背中やお腹まわりのラインへ
                             </p>
                         </li>
-                        <li class="personal__value-item">
+                        <li class="personal__value-item reveal">
                             <p class="personal__value-name">巡り</p>
                             <p class="personal__value-text">
                                 全身を大きく動かして巡りを促し、日常のコンディショニングへ
                             </p>
                         </li>
-                        <li class="personal__value-item">
+                        <li class="personal__value-item reveal">
                             <p class="personal__value-name">筋力</p>
                             <p class="personal__value-text">
                                 自重とマシンの負荷で、しなやかでバランスのよい筋力を少しずつ
@@ -497,9 +512,15 @@
             </section>
 
             <!-- インストラクターセクション -->
-            <div class="instructor-wrap">
+            <div id="instructor" class="instructor-wrap">
+                <div class="section__head reveal">
+                    <h2 class="section__title">
+                        <span class="phrase">身体を知ることが、</span
+                        ><span class="phrase">自信につながるように。</span>
+                    </h2>
+                </div>
                 <div class="instructor-frame">
-                    <section id="instructor" class="instructor">
+                    <section class="instructor reveal">
                         <figure class="instructor__photo">
                             <div class="instructor__photo-wrap">
                                 <img
@@ -512,13 +533,8 @@
                             </figcaption>
                         </figure>
                         <div class="instructor__text">
-                            <h2 class="instructor__copy">
-                                <span class="phrase">身体を知ることが、</span
-                                ><span class="phrase"
-                                    >自信につながるように。</span
-                                >
-                            </h2>
-                            <p class="section__lead">
+                            <p class="instructor__lead">
+                                はじめまして、FORMAの彩です。
                                 悩みや身体の状態は、人によって異なります。決まったメニューをこなすのではなく、動きを丁寧に確認し、わかりやすくお伝えすることを大切にしています。今の身体と、これから目指したい姿に寄り添いながら、進めていきます。
                             </p>
                             <h3 class="instructor__qual">
@@ -536,7 +552,7 @@
                     </section>
                 </div>
             </div>
-            <div class="insta">
+            <div class="insta reveal">
                 <div class="insta__logo">
                     <a aria-label="Instagram" href="#"
                         ><svg data-name="Layer 1" viewBox="0 0 1000 1000">
@@ -579,7 +595,7 @@
             </div>
 
             <section id="trial" class="trial">
-                <div class="section__head">
+                <div class="section__head reveal">
                     <h2 class="section__title">体験レッスン</h2>
                     <p class="section__lead">
                         体験レッスンはカウンセリングを含めて約60分。ご予約から当日の振り返りまで、流れをご紹介します。
@@ -587,7 +603,7 @@
                 </div>
                 <div class="trial__flow">
                     <ul class="trial__flow-card">
-                        <li>
+                        <li class="reveal">
                             <img
                                 src="./image/flow-step1-396937792.webp"
                                 alt="予約をする女性の画像"
@@ -597,10 +613,10 @@
                             </h3>
                             <p class="trial__card-text">
                                 ご希望の日時をお選びください。
-                                気になることやご相談などがございましたら、予約時にお気軽にご記入ください。
+                                気になることやご相談などがございましたら、予約時にお気軽にお尋ねください。
                             </p>
                         </li>
-                        <li>
+                        <li class="reveal">
                             <img
                                 src="./image/flow-step2-2098210749.webp"
                                 alt="ヒアリングをする女性"
@@ -612,7 +628,7 @@
                                 まずは気になることや目標、その日の体調などを伺いながら、あなたに合ったレッスン内容を一緒に決めていきます。
                             </p>
                         </li>
-                        <li>
+                        <li class="reveal">
                             <img
                                 src="./image/flow-step3-2106033627.webp"
                                 alt="レッスンの様子"
@@ -622,7 +638,7 @@
                                 インストラクターが、身体の状態に合わせたマット・リフォーマーのレッスンを丁寧に行います。
                             </p>
                         </li>
-                        <li>
+                        <li class="reveal">
                             <img
                                 src="./image/flow-step4-44244402.webp"
                                 alt="落ち着いて話をするための座席"
@@ -634,7 +650,7 @@
                         </li>
                     </ul>
                 </div>
-                <article class="trial__price">
+                <article class="trial__price reveal">
                     <div class="trial__price-row">
                         <div class="trial__price-head">
                             <h3 class="trial__price-title">
@@ -648,23 +664,22 @@
                             <span class="trial__price-amount">&yen;5,500</span
                             ><span class="trial__price-tax">(税込)</span>
                         </p>
+                        <a class="btn__cta" href="#">体験レッスンのご予約</a>
                     </div>
                     <p class="note">
-                        継続レッスンの料金や通い方は、LINEでお問い合わせください。
-                    </p>
-                    <p class="note">
-                        友だち追加だけでは予約確定になりません。質問だけでも大丈夫です。
+                        継続レッスンの料金や通い方は、お問い合わせください。
+                        <span class="phrase">ご質問だけでも大歓迎です。</span>
                     </p>
                 </article>
             </section>
 
             <!-- FAQセクション -->
             <section id="faq" class="faq">
-                <div class="section__head">
+                <div class="section__head reveal">
                     <h2 class="section__title">よくあるご質問</h2>
                 </div>
                 <dl>
-                    <div class="faq__qa">
+                    <div class="faq__qa reveal">
                         <dt class="faq__q">
                             <button type="button" aria-expanded="false">
                                 ピラティスってなんですか？
@@ -685,7 +700,7 @@
                         </dd>
                     </div>
 
-                    <div class="faq__qa">
+                    <div class="faq__qa reveal">
                         <dt class="faq__q">
                             <button type="button" aria-expanded="false">
                                 運動が苦手でも大丈夫ですか？
@@ -696,7 +711,7 @@
                         </dd>
                     </div>
 
-                    <div class="faq__qa">
+                    <div class="faq__qa reveal">
                         <dt class="faq__q">
                             <button type="button" aria-expanded="false">
                                 背中以外の悩みも相談できますか？
@@ -707,7 +722,7 @@
                         </dd>
                     </div>
 
-                    <div class="faq__qa">
+                    <div class="faq__qa reveal">
                         <dt class="faq__q">
                             <button type="button" aria-expanded="false">
                                 何を持って行けばよいですか？
@@ -718,7 +733,7 @@
                         </dd>
                     </div>
 
-                    <div class="faq__qa">
+                    <div class="faq__qa reveal">
                         <dt class="faq__q">
                             <button type="button" aria-expanded="false">
                                 スタジオはどこにありますか？
@@ -733,7 +748,7 @@
 
             <!-- マタニティセクション -->
             <section id="maternity" class="maternity">
-                <div class="maternity__inner">
+                <div class="maternity__inner reveal">
                     <div class="maternity__media">
                         <svg
                             class="maternity__silhouette"
@@ -756,29 +771,56 @@
                         <p class="note">主治医の運動許可を確認いたします。</p>
                     </div>
                 </div>
-                <a href="#" class="btn btn--maternity"
-                    >マタニティピラティスのご案内</a
-                >
+                <a href="#" class="btn btn--maternity">
+                    <svg
+                        class="btn--maternity__svg"
+                        viewBox="0 0 320 52"
+                        preserveAspectRatio="none"
+                        aria-hidden="true"
+                    >
+                        <path
+                            class="btn--maternity__base"
+                            d="M318 28 C318 40.5 307.5 50 294 50 H26 C12.5 50 2 39.5 2 26 C2 12.5 12.5 2 26 2 H276"
+                        />
+                        <path
+                            class="btn--maternity__base"
+                            d="M270 -3 L278 2 L270 7"
+                        />
+                        <path
+                            class="btn--maternity__draw-loop"
+                            pathLength="100"
+                            d="M318 28 C318 40.5 307.5 50 294 50 H26 C12.5 50 2 39.5 2 26 C2 12.5 12.5 2 26 2 H276"
+                        />
+                        <path
+                            class="btn--maternity__draw-head"
+                            pathLength="100"
+                            d="M270 -3 L278 2 L270 7"
+                        />
+                    </svg>
+                    <span>マタニティピラティスのご案内</span>
+                </a>
             </section>
 
             <!-- アクセスセクション -->
             <section id="access" class="access">
-                <div class="section__head">
+                <div class="section__head reveal">
                     <h2 class="section__title">アクセス・店舗情報</h2>
                 </div>
 
-                <dl>
+                <dl class="reveal">
                     <dt>FORMA</dt>
                     <dd>ピラティススタジオ</dd>
                     <dt>所在地</dt>
                     <dd>〒730-0051 広島市中区大手町5丁目5-23 東宝ビル 301</dd>
                     <dt>営業時間</dt>
-                    <dd>9時00分～19時30分（月曜日～金曜日）</dd>
-                    <dd>9時00分～17時00分（土曜日）</dd>
+                    <dd class="access__hours">
+                        9時00分～19時30分（月曜日～金曜日）<br />
+                        9時00分～17時00分（土曜日）
+                    </dd>
                     <dt>定休日</dt>
                     <dd>日曜日</dd>
                     <dt>ご予約・ご相談</dt>
-                    <dd>公式LINE（友だち追加後「体験希望」と送信）</dd>
+                    <dd><a href="#">ご予約・ご相談はこちらからどうぞ</a></dd>
                 </dl>
             </section>
         </main>
@@ -790,29 +832,25 @@
                 </a>
                 <small>パーソナルピラティス</small>
             </div>
+            <nav class="footer__nav" aria-label="フッターメニュー">
+                <ul>
+                    <li><a href="#worries">お悩みと姿勢へのアプローチ</a></li>
+                    <li><a href="#personal">パーソナルレッスン</a></li>
+                    <li><a href="#instructor">インストラクター</a></li>
+                    <li><a href="#trial">体験の流れ</a></li>
+                    <li><a href="#faq">よくある質問</a></li>
+                    <li><a href="#maternity">マタニティ・産後</a></li>
+                    <li><a href="#access">アクセス</a></li>
+                </ul>
+            </nav>
             <a class="footer__privacy" href="#">プライバシーポリシー</a>
             <div class="footer__copy">
                 <small>&copy; 2026 FORMA. All rights reserved.</small>
             </div>
         </footer>
 
-        <!-- navメニュー -->
-        <section id="menu" class="menu">
-            <ul>
-                <li>お悩みと姿勢へのアプローチ</li>
-                <li>パーソナルレッスン</li>
-                <li>インストラクター</li>
-                <li>体験の流れ</li>
-                <li>体験レッスンの料金</li>
-                <li>よくある質問</li>
-                <li>マタニティ・産後</li>
-                <li>アクセス</li>
-                <li>ピラティスとは</li>
-            </ul>
-        </section>
-
-        <div class="cta__btn">
-            <dl>
+        <div class="btn__fixed-wrap">
+            <dl class="btn__fixed-text">
                 <dt>
                     <p>初回体験レッスン</p>
                 </dt>
@@ -820,6 +858,7 @@
                     <strong>60分&yen;5,500(税込)</strong>
                 </dd>
             </dl>
+            <a class="btn__fixed" href="#">体験レッスンのご予約</a>
         </div>
     </body>
 </html>

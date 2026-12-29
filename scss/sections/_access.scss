@@ -5,17 +5,18 @@
 .access {
     width: min($content-pc, calc(100% - 32px));
     margin-inline: auto;
+    margin-bottom: 0;
 
     dl {
         display: grid;
         grid-template-columns: 120px 1fr;
-        border-top: 1px solid $line;
         font-size: $fs-small;
     }
 
     dt,
     dd {
-        padding: 12px 8px;
+        padding-block: 16px;
+        padding-inline: 8px;
         border-bottom: 1px solid $line;
     }
 
@@ -23,6 +24,9 @@
         font-family: $font-heading;
         font-weight: 600;
         color: $ink-soft;
+    }
+    &__hours {
+        line-height: 1.75;
     }
 
     @media (max-width: $bp-main) {

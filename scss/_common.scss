@@ -1,12 +1,12 @@
 // _common.scss — デザイントークン（ver3.5 実測）
 
-// フォントサイズ基準
-$fs-hero: clamp(28px, 4.3vw, 46px);
+// フォントサイズ基準 【最大値 ÷ 1080 × 100】
+$fs-hero: clamp(28px, 4.2vw, 46px);
 $fs-h1: clamp(12px, 1.3vw, 14px);
-$fs-h2: clamp(24px, 3vw, 32px);
+$fs-h2: clamp(20px, 2.96vw, 32px);
 $fs-h3: clamp(18px, 2vw, 22px);
 $fs-h4: clamp(18px, 1.9vw, 20px);
-$fs-catch: clamp(18px, 2.4vw, 26px);
+$fs-catch: clamp(24px, 3.33vw, 36px);
 $fs-lead: 17px;
 $fs-body: 16px;
 $fs-small: 14px;
@@ -32,7 +32,7 @@ $lav: #b7a3dd; // ラベンダー
 $lav-deep: #8468b3; // 濃いラベンダー
 $lav-soft: #e9e2f7; // 淡いラベンダー
 $line: #f0dce9; // 罫線
-
+$btn-hover: #fffafb;
 // ---------- 専用色（変数化しないものも、ここに集約） ----------
 // 彩さんの写真の座布団だけ変数ではなく直書き（#bfaee4、12pxずらした面）。
 $aya-mat: #bfaee4;
@@ -63,6 +63,7 @@ $content-pc: 700px;
 $section-pad-pc: 160px;
 $section-pad-sp: 100px;
 $block-gap-pc: 48px; // セクション内の大きなブロック間（PC）
+$block-gap-sp: 24px;
 $scroll-margin-pc: 96px;
 $scroll-margin-sp: 84px;
 

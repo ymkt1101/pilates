@@ -6,8 +6,12 @@
 footer {
     max-width: $wrap;
     background: $bg;
+    padding-inline: 0.5rem;
     margin-inline: auto;
     text-align: center;
+    @media (max-width: $bp-main) {
+        padding-bottom: 96px;
+    }
 
     .footer {
         &__head {
@@ -69,5 +73,26 @@ footer {
         //         text-decoration-color: $rose-deep;
         //     }
         // }
+
+        &__nav {
+            margin-block: 24px;
+
+            ul {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 8px 20px;
+                list-style: none;
+                padding: 0;
+            }
+            a {
+                color: $ink;
+                font-size: $fs-small;
+                text-decoration: none;
+                &:hover {
+                    color: $rose-deep;
+                }
+            }
+        }
     }
 }

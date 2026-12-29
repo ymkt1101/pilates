@@ -7,58 +7,85 @@
     &__info {
         display: grid;
         grid-template-columns: 0.8fr 1.2fr;
-        gap: 2.75rem;
+        grid-template-areas:
+            "img head"
+            "img text";
+        column-gap: 2.75rem;
         align-items: start;
         max-width: 960px;
         margin-inline: auto;
         padding-bottom: $block-gap-pc;
 
         @media (max-width: $bp-main) {
+            padding-bottom: $block-gap-sp;
+        }
+
+        .personal__img {
+            grid-area: img;
+        }
+
+        .section__head {
+            grid-area: head;
+        }
+
+        .personal__text {
+            grid-area: text;
+        }
+
+        @media (max-width: $bp-main) {
             grid-template-columns: 1fr;
+            grid-template-areas:
+                "head"
+                "img"
+                "text";
             gap: 1.75rem;
         }
     }
 
-    .section__title {
-        text-align: left;
-        line-height: 1.5;
-        margin-bottom: 0.75rem;
+    .section {
+        &__head {
+            @media (max-width: $bp-main) {
+                margin-bottom: 0;
+            }
+        }
 
-        .phrase {
-            display: block;
+        &__title {
+            text-align: left;
+            line-height: 1.5;
+            margin-bottom: 0.75rem;
+
+            .phrase {
+                display: block;
+            }
+        }
+
+        &__lead {
+            text-align: left;
         }
     }
-
-    .section__lead {
-        text-align: left;
-    }
-
     &__img {
         width: 100%;
+    }
+    & img {
+        aspect-ratio: 4 / 4.5;
+        border-radius: $radius-photo;
+        object-fit: cover;
+        object-position: center;
 
-        & img {
-            aspect-ratio: 4 / 4.5;
-            border-radius: $radius-photo;
-            object-fit: cover;
-            object-position: center;
-
-            @media (max-width: $bp-main) {
-                aspect-ratio: 4 / 3.2;
-            }
+        @media (max-width: $bp-main) {
+            aspect-ratio: 4 / 3.2;
         }
     }
 
     &__value {
         width: 100%;
-        padding: 1rem;
-        margin-bottom: 24px;
         background: $card;
         border-radius: $radius-card;
+        padding: 1rem;
 
         &-head {
             display: flex;
             justify-content: space-between;
-            padding-block: 3rem;
 
             @media (max-width: $bp-sp-func) {
                 display: block;
@@ -74,10 +101,10 @@
             display: grid;
             grid-template-columns: repeat(5, 1fr);
             gap: 1rem;
-            padding-bottom: 1rem;
+            padding-top: 1rem;
 
             @media (max-width: $bp-sp-func) {
-                display: block;
+                grid-template-columns: 1fr;
                 padding-bottom: 0.5rem;
             }
 
@@ -87,6 +114,10 @@
                 border: 1px solid $line;
                 border-radius: $radius-card;
                 background: $card;
+                @media (max-width: $bp-sp-func) {
+                    display: block;
+                    margin-bottom: 0;
+                }
             }
         }
 

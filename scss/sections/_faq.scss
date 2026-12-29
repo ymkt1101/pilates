@@ -7,12 +7,6 @@
     max-width: $content-pc;
     margin-inline: auto;
 
-    & .section__head {
-        margin-bottom: $block-gap-pc;
-        padding-bottom: $block-gap-pc;
-        border-bottom: 1px solid $line;
-    }
-
     &__q {
         position: relative;
         padding: 1rem;
@@ -43,6 +37,7 @@
 
     &__a {
         padding: 2rem;
+        line-height: 1.75;
     }
 
     &__more {

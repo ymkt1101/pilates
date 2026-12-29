@@ -9,12 +9,14 @@
     max-width: $wrap;
     margin-inline: auto;
 
-    .section__ {
+    .section {
         &__head {
-            margin-bottom: $block-gap-pc;
+            margin-bottom: 24px;
         }
-        &title {
-            margin-bottom: 0;
+        &__title {
+            @media (max-width: $bp-main) {
+                margin-bottom: $block-gap-sp;
+            }
         }
     }
 
@@ -65,10 +67,17 @@
     &__cards {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
-        gap: 2rem;
+        gap: 0 2rem;
+        margin-block: $block-gap-pc;
+
         @media (max-width: $bp-main) {
             grid-template-columns: 1fr;
-            gap: 1.5rem;
+            gap: 0 0.5rem;
+            margin-block: $block-gap-sp;
+        }
+
+        & .note {
+            grid-column: 1 / -1;
         }
     }
 
@@ -87,10 +96,12 @@
                 margin-bottom: 0.5rem;
                 border-radius: $radius-card;
             }
-            & image-before,
-            & image-after {
-                width: 50%;
-            }
+
+            // 2枚並びの時に使う
+            // & .approach__photo--before,
+            // & .approach__photo--after {
+            //   width: 50%;
+            // }
         }
     }
 
@@ -102,6 +113,11 @@
     &__more {
         text-align: center;
         margin-top: 24px;
+        margin-bottom: 60px;
+
+        @media (max-width: $bp-main) {
+            margin-bottom: 48px;
+        }
 
         > *:not(summary) {
             text-align: left;
@@ -132,10 +148,9 @@
                 font-size: 12px;
                 transition: transform 0.2s ease;
             }
-
-            &[open] > summary::after {
-                transform: rotate(180deg);
-            }
+        }
+        &[open] > summary::after {
+            transform: rotate(180deg);
         }
     }
 
@@ -145,11 +160,12 @@
         margin-inline: auto;
         grid-template-columns: repeat(3, 1fr);
         gap: 1.5rem;
-        margin-block: 44px;
+        margin-block: $block-gap-pc;
 
         @media (max-width: $bp-main) {
             width: 100%;
             max-width: $content-pc;
+            margin-block: $block-gap-sp;
             margin-inline: auto;
             grid-template-columns: 1fr;
             gap: 1.25rem;
@@ -188,7 +204,7 @@
             font-family: $font-heading;
             font-weight: 700;
             color: #a571ad;
-            letter-spacing: 1.5;
+            letter-spacing: 0.1rem;
             margin-bottom: 14px;
         }
 
